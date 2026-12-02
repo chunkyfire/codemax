@@ -1,0 +1,177 @@
+Zentrale Notaufnahme Musterklinik
+Patient: [[N|Hüseyin Yılmaz]], geb. [[G|04.11.1961]]
+[[A|Breidenbachstraße 14]], [[A|51373 Leverkusen]]
+Fallnummer: [[I|2026117731]]
+
+Vorstellung am 03.11.2026 um 21:40 Uhr mit RTW (Notfallsanitäter [[N|Kevin Brandt]]).
+Herr [[N|Yılmaz]] (65 J.) klagt über retrosternalen Druck seit 19:15 Uhr. Ehefrau [[N|Emine]] begleitet, erreichbar unter [[T|0176 44219087]].
+Vorerkrankungen: arterielle Hypertonie, Diabetes mellitus Typ 2 (Metformin 1000 mg 1-0-1), Z. n. PTCA 2019.
+Familienanamnese: Vater Herzinfarkt mit 60, Bruder Diabetes mellitus Typ 1.
+Vitalwerte: RR 168/94 mmHg, HF 102/min, SpO2 95 %, Temp 36,8 °C, GCS 15.
+Labor: Troponin T hs 48 ng/l, CK 210 U/l, Kalium 4,1 mmol/l, Kreatinin 1,2 mg/dl, Leukozyten 9800/µl.
+EKG: ST-Senkungen V4-V6, Levine-Zeichen positiv.
+Diagnose: I21.4 G NSTEMI, I10.90 G.
+Hausarzt Dr. [[N|Weinreich]] wird informiert.
+=====
+Notaufnahme – Kurzbrief
+[[N|Kowalczyk]], [[N|Agnieszka]], * [[G|17.02.1988]]
+Versichertennummer: [[I|K482910375]]
+
+Aufnahme am 05.11.2026, 08:12 Uhr. Die 38-jährige Patientin stellt sich mit Unterbauchschmerzen rechts vor. Lebensgefährte [[N|Tomasz Nowak]] hat sie gebracht.
+McBurney-Punkt druckdolent, Blumberg positiv, Psoas-Zeichen negativ. Schwangerschaftstest negativ.
+Labor: CRP 6,8 mg/dl, Leukozyten 14200/µl, Hb 12,9 g/dl, Lipase 32 U/l.
+Sonographie: freie Flüssigkeit im Douglas, Appendix nicht sicher darstellbar.
+Diagnose: K35.8 V Appendizitis, R10.3 G.
+Mutter Mammakarzinom, Schwester Brustkrebs.
+Rücksprache mit OA Dr. med. [[N|Florian Haberkorn]], Chirurgie.
+=====
+Sehr geehrte Frau Kollegin [[N|Lindqvist]],
+
+wir berichten über Ihren Patienten Herrn [[N|Giuseppe Russo]], geboren am [[G|9. August 1949]], wohnhaft [[A|Am Stadtpark 3]], [[A|51379 Leverkusen]].
+Vorstellung am 06.11.2026 um 14:05 Uhr nach Sturz im Bad. Sohn [[N|Marco]] fand ihn am Boden liegend.
+77-jähriger Patient mit Morbus Parkinson (L-Dopa), Vorhofflimmern unter Marcumar (INR 3,1), Z. n. Apoplex 2021.
+Befund: Platzwunde occipital 3 cm, Battle-Zeichen negativ, Pupillen isokor, Glasgow Coma Scale 14.
+CCT: keine Blutung. Wundversorgung mit 4 Einzelknopfnähten.
+Diagnose: S01.0 G, S06.0 G Commotio cerebri, W19.9!.
+Rückfragen an Station 4b, Tel. [[T|0123 456-4410]].
+
+Mit freundlichen Grüßen
+Dr. [[N|Sevgi Arslan]]
+Assistenzärztin
+=====
+ZNA Kurzbericht
+Name: [[N|Becker]], Vorname: [[N|Hannelore]]
+Geburtsdatum: [[G|23.06.1938]]
+Anschrift: [[A|Wiesdorfer Platz 7]], [[A|51373 Leverkusen]]
+KVNR [[I|B204857361]]
+
+Kontakt am 07.11.2026 um 02:30 Uhr. Die 88-jährige Patientin aus dem Pflegeheim, Betreuerin [[N|Ursula Pohl]] ([[T|02171 581290]]) informiert.
+Seit gestern Fieber 39,2 °C, Dysurie, zunehmende Vigilanzminderung. Bekannte Alzheimer-Demenz.
+Labor: CRP 18,4 mg/dl, PCT 2,1 ng/ml, Leukozyten 17600/µl, Natrium 131 mmol/l, Laktat 2,8 mmol/l.
+Urinstix: Nitrit positiv, Leukozyten +++.
+Diagnose: N39.0 G Harnwegsinfekt, A41.9 V Urosepsis, G30.1 G.
+Tochter gesund, Vater Herzinfarkt.
+=====
+Notaufnahme, 08.11.2026, 11:20 Uhr
+Pat.: [[N|Fatima Al-Hassan]], geb. [[G|30.09.2001]]
+Telefon: [[T|0157 3392018]]
+E-Mail: [[E|f.alhassan@example.org]]
+
+25-jährige Patientin mit akuter Atemnot. Bekanntes Asthma bronchiale, Inhalation mit Salbutamol 3 Hübe ohne Besserung.
+Auskultation: Giemen und Brummen beidseits. SpO2 89 % unter Raumluft, AF 28/min.
+BGA: pH 7,46, pCO2 31 mmHg, pO2 58 mmHg, BE -1,2.
+Therapie: Prednisolon 50 mg i.v., Ipratropium und Salbutamol vernebelt, O2-Gabe 2 l/min.
+Diagnose: J45.9 G, J96.0 G.
+Ehemann [[N|Omar]] wurde telefonisch verständigt.
+=====
+Kurzbrief Notaufnahme
+Patient Herr [[N|Wolfgang Schmitz]], * [[G|11.01.1955]], [[A|Kölner Straße 212]], [[A|51379 Leverkusen]]
+Aufnahme-Nr.: [[I|4471200]]
+
+Vorstellung am 09.11.2026 um 17:45 Uhr mit akuter Epistaxis links seit 2 Stunden.
+71-jähriger Patient unter Apixaban 5 mg 1-0-1 bei Vorhofflimmern, Z. n. Lungenembolie 2024.
+RR 182/101 mmHg, HF 88/min.
+Rhinoendoskopie: Blutungsquelle Locus Kiesselbachi links, Lokalanästhesie und vordere Tamponade, Dauer 35 Min.
+Labor: Hb 11,8 g/dl, Thrombozyten 214/nl, Quick 92 %.
+Diagnose: R04.0 G, I48.1 G.
+Ehefrau [[N|Renate Schmitz]] holt ihn ab. Hausärztin [[N|Pütz]] erhält Kopie.
+=====
+Notaufnahme Musterklinik
+[[N|Nguyen]], [[N|Thi Lan]], geb. [[G|02.12.1979]]
+
+Vorstellung am 10.11.2026 um 09:55 Uhr. Die 46-jährige Patientin berichtet über Kopfschmerz und Fotophobie seit dem Morgen.
+Brudzinski negativ, Kernig negativ, keine Meningismuszeichen. NRS 7.
+Vorerkrankungen: Migräne mit Aura, Hashimoto-Thyreoiditis (L-Thyroxin 75 µg).
+Labor: CRP 0,3 mg/dl, Leukozyten 7200/µl, TSH 2,1 mU/l.
+Diagnose: G43.1 G Migräne mit Aura.
+Mutter und Vater Hypertonie.
+Partnerin [[N|Julia Brenner]] begleitet die Patientin, Rückruf unter [[T|0170 9981234]].
+Bericht an Hausarzt Dr. [[N|Kemal Öztürk]], [[A|Hauptstraße 101]], [[A|51373 Leverkusen]].
+=====
+ZNA – Befundbericht
+Patient: [[N|Dmitri Wolkow]]
+Geburtsdatum: [[G|14.05.1990]]
+Krankenversichertennummer: [[I|W918273645]]
+
+Vorstellung am 11.11.2026 um 23:50 Uhr nach Fahrradsturz.
+36-jähriger Patient mit Schmerzen im rechten Handgelenk, Fallhand verneint, Tabatière druckdolent.
+Röntgen: distale Radiusfraktur loco typico (Colles), keine Dislokation.
+Therapie: Gipsschiene, Ibuprofen 600 mg.
+Diagnose: S52.51 G, V99!.
+Freundin [[N|Swetlana]] fährt ihn nach Hause.
+Wiedervorstellung in der Unfallchirurgie am 14.11.2026 um 10:00 Uhr.
+=====
+Sehr geehrter Herr Dr. [[N|Hoffmann]],
+
+vielen Dank für die Zuweisung Ihrer Patientin Frau [[N|Elif Demir]], geb. [[G|21. Juli 1996]].
+Vorstellung am 12.11.2026, 15:30 Uhr. 30-jährige Patientin in der 9. SSW mit vaginaler Blutung.
+β-HCG 18400 IU/l, Hb 13,4 g/dl. Sonographie: intakte intrauterine Gravidität, Herzaktion positiv.
+Diagnose: O20.0 G drohender Abort.
+Die Patientin wird von ihrer Schwiegermutter [[N|Ayşe Demir]] begleitet.
+Telefonische Erreichbarkeit: [[T|+49 176 55501234]].
+
+Mit kollegialen Grüßen
+[[N|Lukas Brehm]]
+Facharzt für Innere Medizin
+=====
+Notaufnahme – Kurzbrief
+Herr [[N|Ahmed]] [[N|Benali]], 58 J., geb. [[G|01.03.1968]]
+wohnt in der [[A|Lindenhöhe 4a]], [[A|51381 Leverkusen]]
+
+Vorstellung am 13.11.2026 um 06:20 Uhr mit kolikartigen Flankenschmerzen links.
+Nierenlager klopfschmerzhaft links, Murphy-Zeichen negativ.
+Urinstix: Erythrozyten +++, Nitrit negativ.
+Labor: Kreatinin 1,4 mg/dl, Harnstoff 48 mg/dl, CRP 1,1 mg/dl, Leukozyten 11300/µl.
+Sonographie: Harnstau Grad II links. Metamizol 1 g i.v., Butylscopolamin.
+Diagnose: N20.1 G Ureterstein, N13.3 G.
+Schwester Diabetes, Vater Nierensteine.
+Sohn [[N|Yusuf]] ist unter [[T|0151/22334455]] erreichbar.
+=====
+Kurzbericht Notaufnahme
+[[N|Marchetti]], [[N|Francesca]], * [[G|28.10.1984]]
+IK [[I|260530012]]
+
+Vorstellung am 14.11.2026 um 19:10 Uhr. 42-jährige Patientin mit vorderer Schulterluxation rechts nach Sturz beim Volleyball.
+Hill-Sachs-Läsion im Röntgen nicht sicher, Bankart unklar. DMS intakt.
+Geschlossene Reposition in Analgosedierung mit Propofol 80 mg, Gilchrist-Verband.
+Diagnose: S43.01 G.
+Begleitet von Ehemann [[N|Luca Marchetti]]. Nachbarin Frau [[N|Krause]] kümmert sich um die Kinder.
+Pflegerin [[N|Svenja]] hat die Überwachung nach Sedierung übernommen.
+=====
+Zentrale Notaufnahme
+Patientin: [[N|Ingrid Hollmann]], geb. [[G|19.04.1946]]
+[[A|Opladener Weg 9]], [[A|51371 Leverkusen]]
+Telefon [[T|0214 7788990]]
+
+Vorstellung am 15.11.2026 um 12:40 Uhr. Die 80-jährige Patientin mit zunehmender Dyspnoe und Beinödemen.
+Bekannte Herzinsuffizienz NYHA III, COPD GOLD 2, Z. n. Mammakarzinom 2010.
+NT-proBNP 4800 pg/ml, Kreatinin 1,6 mg/dl, Kalium 5,2 mmol/l, Hb 10,9 g/dl.
+Röntgen-Thorax: Pleuraergüsse beidseits, Kerley-B-Linien.
+Therapie: Furosemid 40 mg i.v.
+Diagnose: I50.13 G, J44.9 G.
+Lebensgefährte [[N|Heinz Brück]] ist informiert. Bruder Diabetes mellitus Typ 1.
+Stationsärztin [[N|Petra Schneider]] übernimmt.
+=====
+Notaufnahme Leverkusen – Arztbrief
+Patient: [[N|Mustafa Kaya]], geboren am [[G|3. Mai 1972]]
+
+Kontakt am 16.11.2026 um 04:15 Uhr. 54-jähriger Patient mit Thoraxschmerz und Dyspnoe nach Langstreckenflug.
+Wells-Score 6, D-Dimere 2,8 mg/l, Troponin 22 ng/l.
+CT-Angiographie: zentrale Lungenembolie rechts.
+Therapie: Heparin 5000 IE i.v. als Bolus.
+Diagnose: I26.9 G.
+Familienanamnese: Mutter Thrombose.
+Sein Neffe [[N|Emre Kaya]], [[T|0177 1234567]], wurde verständigt.
+Pfleger [[N|Jonas]] hat die Vitalzeichen dokumentiert: RR 132/80 mmHg, HF 112/min, SpO2 91 %.
+=====
+Kurzbrief ZNA
+Name: [[N|Schäfer]], [[N|Dieter]]
+geb. [[G|06.08.1959]]
+[[A|An der Wupper 22]], [[A|51373 Leverkusen]]
+
+Vorstellung am 17.11.2026 um 16:25 Uhr mit akuter Lumbago nach Heben.
+Lasègue negativ, keine Paresen, Reflexe seitengleich, Babinski negativ.
+Therapie: Ibuprofen 600 mg, Tizanidin 2 mg.
+Diagnose: M54.5 G.
+Schwiegersohn [[N|Patrick Lenz]] bringt ihn nach Hause. Hausarzt [[N|Fischbach]] wurde informiert.
+Labor: CRP 0,2 mg/dl.

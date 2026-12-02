@@ -1,0 +1,5394 @@
+{
+ "schema": "brief-zu-ziffern-priority-catalog-v1",
+ "source_file": "Abrechnungsziffern.docx",
+ "source_sha256": "cb8ca3d7fc8365aa762fa52991b10dce0062d4d2dd2ec9512d93bc62aaf29a34",
+ "catalog_snapshot": "2026/Q4, Quellenabruf 2026-10-08; historische Leistungsdaten nicht dadurch validiert",
+ "counts": {
+  "original_positions": 64,
+  "unique_check_targets": 62,
+  "active_independent_targets": 61,
+  "derived_alternative_targets": 1,
+  "systems_unique": {
+   "EBM": 16,
+   "GOAE": 42,
+   "SNR": 4
+  }
+ },
+ "ui_contract": {
+  "priority_badge": "Kolleginnenliste",
+  "deduplicate_checks_by": "check_target.id",
+  "preserve_original_positions": true,
+  "check_for_selected_tariff": {
+   "EBM": [
+    "EBM",
+    "SNR"
+   ],
+   "GOAE": [
+    "GOAE"
+   ]
+  },
+  "never_create_invoice_suggestion_for": [
+   "unperformed",
+   "not_documented",
+   "included_only",
+   "profile_excluded",
+   "external_only"
+  ],
+  "negative_state_wording": "Nicht belegt, sofern der Brief die Leistung nicht ausdrücklich verneint; fehlende Dokumentation beweist keine Nichterbringung.",
+  "coverage_label": "Geprüfte Ziffern der Kolleginnenliste",
+  "derived_alternative_coverage_note": "Bei EBM/SNR bleiben 20 originale Prüfziele die Bezugsgröße. 32033 wird als korrigierte Alternative zusätzlich immer geprüft; Anzeige zum Beispiel '20/20 Originalziele plus 1 korrigierte Alternative'.",
+  "other_tariff_wording": "Andere Gebührenordnung – nach Umschalten geprüft",
+  "confidence_label": "Jev-Score für den Textbeleg",
+  "confidence_note": "Keine kalibrierte Wahrscheinlichkeit für die rechtliche Abrechenbarkeit; Zeit, Erbringer, Berechtigung, Ausschlüsse und PVS-Fallverlauf gesondert prüfen.",
+  "duplicate_note": "GOÄ 3511 steht zweimal in der Ursprungsliste; Zuschlags-Sammelzeile B,C,D,K1 ist eine Überschrift. Keine Mehrfachabrechnung daraus ableiten.",
+  "additional_hard_exclusions": [
+   {
+    "id": "EBM:01601",
+    "belongs_to_colleague_list": false,
+    "context": "EBM – regulärer allgemeinmedizinischer KV-Fall oder Krankenhaus-Notfallfall mit Notfallpauschale",
+    "co_billed_codes": [
+     "03000",
+     "01210",
+     "01212"
+    ],
+    "block_export_when_included": true,
+    "message": "01601 ist im regulären allgemeinmedizinischen KV-Fall in der Versichertenpauschale enthalten; neben den Krankenhaus-Notfallpauschalen 01210/01212 kein zusätzlicher Ansatz. Briefleistung kann als enthalten angezeigt werden, bleibt aber außerhalb der Übernahme.",
+    "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "source_location": "Allgemeine Bestimmungen 2.1.3, Leistungslegende 01601, Anhang 1 (GP-Markierung); Sonderfall Auftragsleistung gesondert prüfen.",
+    "do_not_apply_to": [
+     "GOAE:75"
+    ]
+   }
+  ],
+  "goae75_note": "GOÄ 75 ist unabhängig von der Auswahl KV-Praxis/Notaufnahme auf ausführlichen Bericht einschließlich Anamnese, Befunden und epikritischer Bewertung zu prüfen; die EBM-Inklusionsregel für 01601 ist keine GOÄ-Regel."
+ },
+ "original_positions": [
+  {
+   "id": "original-t1-r3",
+   "ordinal": 1,
+   "docx_table": 1,
+   "docx_row": 3,
+   "literal_original_cells": [
+    "03000",
+    "Versichertenpauschale",
+    "Grundpauschale je Quartal für Hausärzte",
+    "Altersabhängig (03000–03040); einmal pro Quartal"
+   ],
+   "original_code": "03000",
+   "original_label": "Versichertenpauschale",
+   "original_text": "03000 | Versichertenpauschale | Grundpauschale je Quartal für Hausärzte | Altersabhängig (03000–03040); einmal pro Quartal",
+   "system": "EBM",
+   "canonical_codes": [
+    "03000"
+   ],
+   "check_target_ids": [
+    "EBM:03000"
+   ],
+   "current_labels": [
+    "Versichertenpauschale"
+   ],
+   "action": "correct",
+   "rule_notes": "03000 ist die altersabhängige Versichertenpauschale; 03040 ist eine Zusatzpauschale und keine Altersvariante. Allgemeinmedizinisches KV-Profil berücksichtigen; im organisierten Notfalldienst gelten Notfallpauschalen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 03000; Seite 179–180"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r4",
+   "ordinal": 2,
+   "docx_table": 1,
+   "docx_row": 4,
+   "literal_original_cells": [
+    "03230",
+    "Problemorientiertes ärztliches Gespräch",
+    "≥10 Minuten\n< 25 Minuten 2x 03230",
+    "Budgetiert, wird deswegen häufig von der Kasse gestrichen; Dokumentation der Dauer essenziell"
+   ],
+   "original_code": "03230",
+   "original_label": "Problemorientiertes ärztliches Gespräch",
+   "original_text": "03230 | Problemorientiertes ärztliches Gespräch | ≥10 Minuten <  25 Minuten 2x 03230 | Budgetiert, wird deswegen häufig von der Kasse gestrichen; Dokumentation der Dauer essenziell",
+   "system": "EBM",
+   "canonical_codes": [
+    "03230"
+   ],
+   "check_target_ids": [
+    "EBM:03230"
+   ],
+   "current_labels": [
+    "Problemorientiertes Gespräch (je vollendete 10 Minuten)"
+   ],
+   "action": "correct",
+   "rule_notes": "Je vollendete 10 Minuten, nicht eine allgemeine Zweifachregel unter 25 Minuten. Im Notfall/organisierten Notfalldienst ausgeschlossen; nur belegte Gesprächszeit und Kombinationsregeln berücksichtigen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 03230; Seite 199"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r5",
+   "ordinal": 3,
+   "docx_table": 1,
+   "docx_row": 5,
+   "literal_original_cells": [
+    "35100",
+    "Differentialdiagnostische Klärung psychosomatischer Krankheitszustände\n",
+    "Differentialdiagnostische Klärung psychosomatischer Krankheitszustände\nSchriftlicher Vermerk über ätiologische Zusammenhänge\n≥15 Minuten",
+    "Nur mit Ermächtigung, bei akuten und chronischen Beschwerden; mehrfache Abrechnung pro Quartal möglich je nach Einzelfall bei neuen Symptomen"
+   ],
+   "original_code": "35100",
+   "original_label": "Differentialdiagnostische Klärung psychosomatischer Krankheitszustände",
+   "original_text": "35100 | Differentialdiagnostische Klärung psychosomatischer Krankheitszustände | Differentialdiagnostische Klärung psychosomatischer Krankheitszustände Schriftlicher Vermerk über ätiologische Zusammenhänge ≥15 Minuten | Nur mit Ermächtigung, bei akuten und chronischen Beschwerden; mehrfache Abrechnung pro Quartal möglich je nach Einzelfall bei neuen Symptomen",
+   "system": "EBM",
+   "canonical_codes": [
+    "35100"
+   ],
+   "check_target_ids": [
+    "EBM:35100"
+   ],
+   "current_labels": [
+    "Psychosomatische differentialdiagnostische Klärung"
+   ],
+   "action": "correct",
+   "rule_notes": "Mindestens 15 Minuten und schriftlicher Vermerk sind zutreffend; erforderlich ist die fachliche Befähigung gemäß § 7 Abs. 1 Psychotherapie-Vereinbarung. Der Begriff Ermächtigung ersetzt die Qualifikationsprüfung nicht. Ausschluss neben Notfallpauschalen, 03230 und 35110 beachten.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 35100; Seite 908–909"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r6",
+   "ordinal": 4,
+   "docx_table": 1,
+   "docx_row": 6,
+   "literal_original_cells": [
+    "35110",
+    "Verbale Intervention bei psychosomatischen Krankheitszuständen\n",
+    "Verbale Intervention bei psychosomatischen Krankheitszuständen\nSystematische Nutzung der Arzt-Patienten-Interaktion\nDauer mindestens 15 Minuten",
+    "Nur mit Ermächtigung, bis zu 3× täglich abrechenbar, nur in getrennten Sitzungen mit fachlicher Begründung; kein Mehrfachansatz bei einer langen Sitzung."
+   ],
+   "original_code": "35110",
+   "original_label": "Verbale Intervention bei psychosomatischen Krankheitszuständen",
+   "original_text": "35110 | Verbale Intervention bei psychosomatischen Krankheitszuständen | Verbale Intervention bei psychosomatischen Krankheitszuständen Systematische Nutzung der Arzt-Patienten-Interaktion Dauer mindestens 15 Minuten | Nur mit Ermächtigung, bis zu 3× täglich abrechenbar, nur in getrennten Sitzungen mit fachlicher Begründung; kein Mehrfachansatz bei einer langen Sitzung.",
+   "system": "EBM",
+   "canonical_codes": [
+    "35110"
+   ],
+   "check_target_ids": [
+    "EBM:35110"
+   ],
+   "current_labels": [
+    "Psychosomatische verbale Intervention"
+   ],
+   "action": "correct",
+   "rule_notes": "Mindestens 15 Minuten und höchstens dreimal täglich; qualifizierte psychosomatische Grundversorgung und zusätzliche Kontaktzeit bei Parallelleistungen prüfen. Keine Gleichsetzung einer langen Sitzung mit drei getrennten Interventionen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 35110; Seite 909"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r7",
+   "ordinal": 5,
+   "docx_table": 1,
+   "docx_row": 7,
+   "literal_original_cells": [
+    "03360",
+    "Geriatrisches Basisassessment",
+    "Pat < 70j + Demenz / Parkinson / Pflegegrad ll",
+    "2x im Jahr"
+   ],
+   "original_code": "03360",
+   "original_label": "Geriatrisches  Basisassessment",
+   "original_text": "03360 | Geriatrisches  Basisassessment | Pat < 70j + Demenz / Parkinson / Pflegegrad  ll | 2x im Jahr",
+   "system": "EBM",
+   "canonical_codes": [
+    "03360"
+   ],
+   "check_target_ids": [
+    "EBM:03360"
+   ],
+   "current_labels": [
+    "Hausärztlich-geriatrisches Basisassessment"
+   ],
+   "action": "correct",
+   "rule_notes": "Ab 70 Jahren mit geriatrischer Morbidität und/oder Pflegegrad; unter 70 nur definierte Demenz-/Alzheimer-/schwere Parkinsondiagnosen. Standardisierte Selbstversorgungs- und Mobilitäts-/Sturztests obligat. Einmal im Behandlungsfall, höchstens zweimal im Krankheitsfall; nicht pauschal zweimal pro Kalenderjahr.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 03360; Seite 204–205"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r8",
+   "ordinal": 6,
+   "docx_table": 1,
+   "docx_row": 8,
+   "literal_original_cells": [
+    "32030",
+    "Urinstatus",
+    "Mittels Teststreifen",
+    ""
+   ],
+   "original_code": "320 30",
+   "original_label": "Urinstatus",
+   "original_text": "320 30 | Urinstatus | Mittels Teststreifen | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "32030"
+   ],
+   "check_target_ids": [
+    "EBM:32030"
+   ],
+   "current_labels": [
+    "Orientierende Reagenzuntersuchung (kein Urin-Harnstreifentest)"
+   ],
+   "action": "correct",
+   "rule_notes": "Die Kolleginnenbezeichnung 'Urinstatus mittels Teststreifen' ist fachlich falsch: 32030 ist eine orientierende Reagenzuntersuchung und ausdrücklich nicht für Urin mittels Harnstreifentest berechnungsfähig. Für einen Harnstreifentest kommt stattdessen 32033 nur bei Untersuchung von mindestens fünf der acht dort genannten Parameter in Betracht. Das Wort 'Urinstix' allein belegt diese Mindestzahl nicht. Eigene POCT-Erbringung und Berechtigung müssen belegt werden; keine automatische Freigabe aus einem externen Laborbefund.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 32030"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Die Kolleginnenbezeichnung 'Urinstatus mittels Teststreifen' ist fachlich falsch: 32030 ist eine orientierende Reagenzuntersuchung und ausdrücklich nicht für Urin mittels Harnstreifentest berechnungsfähig. Für einen Harnstreifentest kommt stattdessen 32033 nur bei Untersuchung von mindestens fünf der acht dort genannten Parameter in Betracht. Das Wort 'Urinstix' allein belegt diese Mindestzahl nicht. Eigene POCT-Erbringung und Berechtigung müssen belegt werden; keine automatische Freigabe aus einem externen Laborbefund."
+  },
+  {
+   "id": "original-t1-r9",
+   "ordinal": 7,
+   "docx_table": 1,
+   "docx_row": 9,
+   "literal_original_cells": [
+    "32025",
+    "Blutzucker",
+    "",
+    ""
+   ],
+   "original_code": "32025",
+   "original_label": "Blutzucker",
+   "original_text": "32025 | Blutzucker |  | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "32025"
+   ],
+   "check_target_ids": [
+    "EBM:32025"
+   ],
+   "current_labels": [
+    "Quantitative Glucosebestimmung in eigener Praxis"
+   ],
+   "action": "correct",
+   "rule_notes": "Quantitative Glucosebestimmung. Nur bei Erbringung in der Arztpraxis des Vertragsarztes, der sie veranlasst hat; diese Erbringung wird angenommen, wenn das Ergebnis innerhalb einer Stunde nach Materialentnahme vorliegt. Nicht in Laborgemeinschaften abrechenbar. Ein beliebiger Glucosewert, insbesondere aus einem angehängten Fremdlabor-/BGA-Befund, beweist keine eigene gesonderte Leistung. Die amtliche Legende verlangt nicht ausdrücklich ausschließlich Vollblut. Ausschlüsse insbesondere neben 32057 sowie 01732/32880–32882 beachten.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 32025"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Quantitative Glucosebestimmung. Nur bei Erbringung in der Arztpraxis des Vertragsarztes, der sie veranlasst hat; diese Erbringung wird angenommen, wenn das Ergebnis innerhalb einer Stunde nach Materialentnahme vorliegt. Nicht in Laborgemeinschaften abrechenbar. Ein beliebiger Glucosewert, insbesondere aus einem angehängten Fremdlabor-/BGA-Befund, beweist keine eigene gesonderte Leistung. Die amtliche Legende verlangt nicht ausdrücklich ausschließlich Vollblut. Ausschlüsse insbesondere neben 32057 sowie 01732/32880–32882 beachten."
+  },
+  {
+   "id": "original-t1-r10",
+   "ordinal": 8,
+   "docx_table": 1,
+   "docx_row": 10,
+   "literal_original_cells": [
+    "89111",
+    "Influenza",
+    "Standard",
+    "Personen ab dem Alter von 60 Jahre"
+   ],
+   "original_code": "89111",
+   "original_label": "Influenza",
+   "original_text": "89111 | Influenza | Standard | Personen ab dem Alter von 60 Jahre",
+   "system": "SNR",
+   "canonical_codes": [
+    "89111"
+   ],
+   "check_target_ids": [
+    "SNR:89111"
+   ],
+   "current_labels": [
+    "Influenza-Standardimpfung ab 60 Jahren"
+   ],
+   "action": "regional_contract_review",
+   "rule_notes": "Nummer bestätigt: Influenza-Standardimpfung ab 60 Jahren. Regionale Vertragsgeltung, maßgebliche SI-RL und Leistungsdatum vor Freigabe prüfen. Standardindikation hat laut Quellenfußnote grundsätzlich Vorrang.",
+   "source_ref": {
+    "url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 1; SNR 89111"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r11",
+   "ordinal": 9,
+   "docx_table": 1,
+   "docx_row": 11,
+   "literal_original_cells": [
+    "89112",
+    "Influenza Impfung Indikation medizinsich",
+    "alle Schwangeren ab 2. Trimenon, \nbei erhöhter gesundheitlicher Gefährdung infolge eines Grundleidens ab 1. Trimenon \nPersonen ab dem Alter von 6 Monaten mit erhöhter gesundheitlicher Gefährdung infolge eines Grundleidens \nBewohner in Alters- oder Pflegeheimen \nPersonen, die als mögliche Infektionsquelle im selben Haushalt lebende oder von ihnen betreute Risikopersonen gefährden können"
+   ],
+   "original_code": "89112",
+   "original_label": "Influenza  Impfung  Indikation  medizinsich",
+   "original_text": "89112 | Influenza  Impfung  Indikation  medizinsich | alle Schwangeren ab 2. Trimenon,  bei erhöhter gesundheitlicher Gefährdung infolge eines Grundleidens ab 1. Trimenon  Personen ab dem Alter von 6 Monaten mit erhöhter gesundheitlicher Gefährdung infolge eines Grundleidens  Bewohner in Alters- oder Pflegeheimen  Personen, die als mögliche Infektionsquelle im selben Haushalt lebende oder von ihnen betreute Risikopersonen gefährden können",
+   "system": "SNR",
+   "canonical_codes": [
+    "89112"
+   ],
+   "check_target_ids": [
+    "SNR:89112"
+   ],
+   "current_labels": [
+    "Influenza-Indikationsimpfung"
+   ],
+   "action": "regional_contract_review",
+   "rule_notes": "Nummer bestätigt: Influenza-Indikationsimpfung. Die detaillierten Risikogruppen der Ursprungsliste müssen anhand der geltenden SI-RL/Impfvereinbarung geprüft werden; bloße Nummernbestätigung validiert diese Liste nicht vollständig.",
+   "source_ref": {
+    "url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 1; SNR 89112"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t1-r12",
+   "ordinal": 10,
+   "docx_table": 1,
+   "docx_row": 12,
+   "literal_original_cells": [
+    "89112Y",
+    "Influenza Impfung Indikation\nBeruflich",
+    "Personen mit erhöhter beruflicher\nGefährdung, z. B. medizinisches \nPersonal, Personen in Einrichtungen mit umfangreichem Publikumsverkehr sowie Personen, die \nals mögliche Infektionsquelle für \nvon ihnen betreute Risikopersonen \nfungieren können\nPersonen mit erhöhter beruflicher \nGefährdung durch direkten Kontakt \nzu Geflügel und Wildvögeln"
+   ],
+   "original_code": "89112Y",
+   "original_label": "Influenza  Impfung  Indikation Beruflich",
+   "original_text": "89112Y | Influenza  Impfung  Indikation Beruflich | Personen mit erhöhter beruflicher Gefährdung, z. B. medizinisches  Personal, Personen in Einrichtungen mit umfangreichem Publikumsverkehr sowie Personen, die  als mögliche Infektionsquelle für  von ihnen betreute Risikopersonen  fungieren können Personen mit erhöhter beruflicher  Gefährdung durch direkten Kontakt  zu Geflügel und Wildvögeln",
+   "system": "SNR",
+   "canonical_codes": [
+    "89112Y"
+   ],
+   "check_target_ids": [
+    "SNR:89112Y"
+   ],
+   "current_labels": [
+    "Influenza bei beruflicher / gesetzlich erfasster Reiseindikation"
+   ],
+   "action": "regional_contract_review",
+   "rule_notes": "Nummer bestätigt: berufliche beziehungsweise Reiseindikation nach § 11 Abs. 3 SI-RL. Die Tabellenzeile umfasst mehr als die berufliche Indikation in der Ursprungsliste; gesetzliche Reisevoraussetzungen und konkrete Vertragsgeltung prüfen.",
+   "source_ref": {
+    "url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 1; SNR 89112Y"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r1",
+   "ordinal": 11,
+   "docx_table": 2,
+   "docx_row": 1,
+   "literal_original_cells": [
+    "89201R",
+    "Diphtherie, Tetanus (Td) (Erwachsene)",
+    "Auffrischung Tetanus"
+   ],
+   "original_code": "89201R",
+   "original_label": "Diphtherie, Tetanus ( Td ) (Erwachsene)",
+   "original_text": "89201R | Diphtherie, Tetanus ( Td ) (Erwachsene) | Auffrischung Tetanus",
+   "system": "SNR",
+   "canonical_codes": [
+    "89201R"
+   ],
+   "check_target_ids": [
+    "SNR:89201R"
+   ],
+   "current_labels": [
+    "Diphtherie-Tetanus (Td), Auffrischimpfung"
+   ],
+   "action": "regional_contract_review",
+   "rule_notes": "Nummer bestätigt: Auffrischimpfung Diphtherie und Tetanus (Td). Kein allgemeiner Code für jede isolierte Tetanusauffrischung; für monovalentes Tetanus ist unter den jeweiligen Voraussetzungen 89124R vorgesehen. Regionale Vertragsgeltung und Leistungsdatum prüfen.",
+   "source_ref": {
+    "url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 2; SNR 89201R"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r2",
+   "ordinal": 12,
+   "docx_table": 2,
+   "docx_row": 2,
+   "literal_original_cells": [
+    "02300",
+    "Primäre Wundversorgung",
+    "Operativer Eingriff mit einer Dauer von bis zu 5 Minuten",
+    ""
+   ],
+   "original_code": "02300",
+   "original_label": "Primäre Wundversorgung",
+   "original_text": "02300 | Primäre Wundversorgung | Operativer Eingriff mit einer Dauer von bis zu 5 Minuten | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "02300"
+   ],
+   "check_target_ids": [
+    "EBM:02300"
+   ],
+   "current_labels": [
+    "Kleinchirurgie / primäre Wundversorgung I"
+   ],
+   "action": "correct",
+   "rule_notes": "Leistungsinhalt ist operativer Eingriff bis fünf Minuten und/oder primäre Wundversorgung und/oder definierte Epilation. Eine primäre Wundversorgung muss nicht zusätzlich als operativer Fünf-Minuten-Eingriff beschrieben werden; Tageshäufigkeit und Ausschlüsse ergänzen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 02300; Seite 158–159"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r3",
+   "ordinal": 13,
+   "docx_table": 2,
+   "docx_row": 3,
+   "literal_original_cells": [
+    "02301",
+    "Kleinchirurgischer Eingriff II und/oder primäre Wundversorgung mittels Naht",
+    "",
+    ""
+   ],
+   "original_code": "02301",
+   "original_label": "Kleinchirurgischer Eingriff II und/oder primäre Wundversorgung mittels Naht",
+   "original_text": "02301 | Kleinchirurgischer Eingriff II und/oder primäre Wundversorgung mittels Naht |  | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "02301"
+   ],
+   "check_target_ids": [
+    "EBM:02301"
+   ],
+   "current_labels": [
+    "Kleinchirurgie II / primäre Wundversorgung mittels Naht"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 02301"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r4",
+   "ordinal": 14,
+   "docx_table": 2,
+   "docx_row": 4,
+   "literal_original_cells": [
+    "33012",
+    "Sonographie Schilddrüse ",
+    "Genejmigungspflichtige Leistung / Nochmal Nachfragen ob möglich über Jens ?",
+    ""
+   ],
+   "original_code": "33012",
+   "original_label": "Sonographie Schilddrüse ",
+   "original_text": "33012 | Sonographie Schilddrüse  | Genejmigungspflichtige  Leistung / Nochmal Nachfragen ob möglich über  Jens ? | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "33012"
+   ],
+   "check_target_ids": [
+    "EBM:33012"
+   ],
+   "current_labels": [
+    "Schilddrüsensonographie"
+   ],
+   "action": "correct",
+   "rule_notes": "Schilddrüsensonographie grundsätzlich passend; erforderliche fachliche und apparative Genehmigung konkret für Leistungserbringer/Betriebsstätte prüfen. Die interne Frage nach Jens ist keine Abrechnungsregel. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 33012"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Schilddrüsensonographie grundsätzlich passend; erforderliche fachliche und apparative Genehmigung konkret für Leistungserbringer/Betriebsstätte prüfen. Die interne Frage nach Jens ist keine Abrechnungsregel. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation."
+  },
+  {
+   "id": "original-t2-r5",
+   "ordinal": 15,
+   "docx_table": 2,
+   "docx_row": 5,
+   "literal_original_cells": [
+    "33042",
+    "Sonographie Abdomen",
+    "*",
+    "Max. 2x im BHF"
+   ],
+   "original_code": "33042",
+   "original_label": "Sonographie Abdomen",
+   "original_text": "33042 | Sonographie Abdomen | * | Max. 2x im BHF",
+   "system": "EBM",
+   "canonical_codes": [
+    "33042"
+   ],
+   "check_target_ids": [
+    "EBM:33042"
+   ],
+   "current_labels": [
+    "Abdomen-/Retroperitoneumsonographie (B-Mode)"
+   ],
+   "action": "correct",
+   "rule_notes": "Abdomen/Retroperitoneum einschließlich Nieren mittels B-Mode; höchstens zweimal im Behandlungsfall zutreffend. Sonographiegenehmigung und vollständige Kombinationsregeln ergänzen. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 33042"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Abdomen/Retroperitoneum einschließlich Nieren mittels B-Mode; höchstens zweimal im Behandlungsfall zutreffend. Sonographiegenehmigung und vollständige Kombinationsregeln ergänzen. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation."
+  },
+  {
+   "id": "original-t2-r6",
+   "ordinal": 16,
+   "docx_table": 2,
+   "docx_row": 6,
+   "literal_original_cells": [
+    "33076",
+    "Sono Duplex",
+    "Extremitäten",
+    ""
+   ],
+   "original_code": "3307 6",
+   "original_label": "Sono  Duplex",
+   "original_text": "3307 6 | Sono  Duplex | Extremitäten | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "33076"
+   ],
+   "check_target_ids": [
+    "EBM:33076"
+   ],
+   "current_labels": [
+    "Venen einer Extremität, B-Mode, mindestens 8 Beschallungsstellen"
+   ],
+   "action": "correct",
+   "rule_notes": "Venen einer Extremität, B-Mode, mindestens acht Beschallungsstellen; kein allgemeiner Duplex-Code für Extremitäten. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 33076; Seite 857"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Venen einer Extremität, B-Mode, mindestens acht Beschallungsstellen; kein allgemeiner Duplex-Code für Extremitäten. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation."
+  },
+  {
+   "id": "original-t2-r7",
+   "ordinal": 17,
+   "docx_table": 2,
+   "docx_row": 7,
+   "literal_original_cells": [
+    "02100",
+    "Infusion",
+    "Min. 10 Minuten",
+    ""
+   ],
+   "original_code": "02100",
+   "original_label": "Infusion",
+   "original_text": "02100 | Infusion | Min. 10 Minuten | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "02100"
+   ],
+   "check_target_ids": [
+    "EBM:02100"
+   ],
+   "current_labels": [
+    "Infusion, mindestens 10 Minuten"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 02100"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r8",
+   "ordinal": 18,
+   "docx_table": 2,
+   "docx_row": 8,
+   "literal_original_cells": [
+    "02101",
+    "Infusionstherapie",
+    "Min. 60 Minuten",
+    "Antibiotikum"
+   ],
+   "original_code": "02101",
+   "original_label": "Infusionstherapie",
+   "original_text": "02101 | Infusionstherapie | Min. 60 Minuten | Antibiotikum",
+   "system": "EBM",
+   "canonical_codes": [
+    "02101"
+   ],
+   "check_target_ids": [
+    "EBM:02101"
+   ],
+   "current_labels": [
+    "Definierte Infusionstherapie, mindestens 60 Minuten"
+   ],
+   "action": "correct",
+   "rule_notes": "Mindestens 60 Minuten plus eine ausdrücklich definierte Infusionstherapie. Für Antibiotika verlangt diese GOP konsumierende Erkrankung (fortgeschrittenes Malignom/HIV im Stadium AIDS); einfache Antibiotikagabe genügt nicht.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 02101; Seite 154"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r9",
+   "ordinal": 19,
+   "docx_table": 2,
+   "docx_row": 9,
+   "literal_original_cells": [
+    "32247",
+    "BGA",
+    "",
+    ""
+   ],
+   "original_code": "32247",
+   "original_label": "BGA",
+   "original_text": "32247 | BGA |  | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "32247"
+   ],
+   "check_target_ids": [
+    "EBM:32247"
+   ],
+   "current_labels": [
+    "Blutgase / Säure-Basen-Status"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "GOP 32247"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t2-r10",
+   "ordinal": 20,
+   "docx_table": 2,
+   "docx_row": 10,
+   "literal_original_cells": [
+    "03320",
+    "EKG",
+    "Mit mind. 6 Ableitungen",
+    ""
+   ],
+   "original_code": "0 3320",
+   "original_label": "EKG",
+   "original_text": "0 3320 | EKG | Mit mind. 6 Ableitungen | ",
+   "system": "EBM",
+   "canonical_codes": [
+    "03320"
+   ],
+   "check_target_ids": [
+    "EBM:03320"
+   ],
+   "current_labels": [
+    "EKG – enthaltene Teilleistung, kein eigener Ansatz"
+   ],
+   "action": "included_only",
+   "rule_notes": "03320 steht in Anhang 1 als in der Versichertenpauschale enthaltene EKG-Leistung. Für reguläre hausärztliche KV-Abrechnung keine eigenständige zusätzlich ansetzbare GOP.",
+   "source_ref": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "section": "EBM 4/2026; GOP 03320; Seite 1117"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r2",
+   "ordinal": 21,
+   "docx_table": 3,
+   "docx_row": 2,
+   "literal_original_cells": [
+    "1",
+    "Beratung (auch telefonisch)",
+    "",
+    "Unter 10 min \nMit Steigerungsfaktor möglich"
+   ],
+   "original_code": "1",
+   "original_label": "Beratung (auch telefonisch)",
+   "original_text": "1 | Beratung (auch telefonisch) |  | Unter 10 min   Mit Steigerungsfaktor möglich",
+   "system": "GOAE",
+   "canonical_codes": [
+    "1"
+   ],
+   "check_target_ids": [
+    "GOAE:1"
+   ],
+   "current_labels": [
+    "Beratung, auch telefonisch"
+   ],
+   "action": "correct",
+   "rule_notes": "Die GOÄ 1 enthält keine obere Grenze von 10 Minuten. Der Leistungsinhalt ist Beratung, auch telefonisch.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 1"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r3",
+   "ordinal": 22,
+   "docx_table": 3,
+   "docx_row": 3,
+   "literal_original_cells": [
+    "2",
+    "Ausstellung Rezept / Überweisungen",
+    "Wiederholungsrezept/ Überweisung / Übermittlung von Befunden oder ärztliche Anordnung ( RR, P, Temp.)",
+    "Darf nicht neben einer anderen Ziffer stehen!"
+   ],
+   "original_code": "2",
+   "original_label": "Ausstellung Rezept / Überweisungen",
+   "original_text": "2 | Ausstellung Rezept / Überweisungen | Wiederholungsrezept/ Überweisung / Übermittlung von Befunden oder ärztliche Anordnung  ( RR , P,  Temp .) | Darf nicht neben einer anderen Ziffer stehen!",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2"
+   ],
+   "check_target_ids": [
+    "GOAE:2"
+   ],
+   "current_labels": [
+    "Wiederholungsrezept / Überweisung / Befundübermittlung ohne Beratung"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r4",
+   "ordinal": 23,
+   "docx_table": 3,
+   "docx_row": 4,
+   "literal_original_cells": [
+    "3",
+    "Eingehende Beratung",
+    "Das gewöhnliche Maß übersteigende Beratung über 10 min.",
+    "Nicht neben: 1 Nur im Kombination mit 5,6,7,8,800,8001. Nicht mit anderen Ziffern kombinieren."
+   ],
+   "original_code": "3",
+   "original_label": "Eingehende Beratung",
+   "original_text": "3 | Eingehende Beratung | Das gewöhnliche Maß übersteigende Beratung über 10 min. | N icht neben: 1  Nur  im Kombination  mit 5,6,7,8,800,8001. Nicht mit anderen Ziffern kombinieren.",
+   "system": "GOAE",
+   "canonical_codes": [
+    "3"
+   ],
+   "check_target_ids": [
+    "GOAE:3"
+   ],
+   "current_labels": [
+    "Eingehende Beratung, mindestens 10 Minuten"
+   ],
+   "action": "correct",
+   "rule_notes": "Mindestens 10 Minuten; allein oder zusammen mit Untersuchung 5, 6, 7, 8, 800 oder 801.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 3"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r5",
+   "ordinal": 24,
+   "docx_table": 3,
+   "docx_row": 5,
+   "literal_original_cells": [
+    "4",
+    "Fremdanamnese oder Unterweisung einer Bezugsperson",
+    "",
+    ""
+   ],
+   "original_code": "4",
+   "original_label": "Fremdanamnese oder Unterweisung einer Bezugsperson",
+   "original_text": "4 | Fremdanamnese oder Unterweisung einer Bezugsperson |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "4"
+   ],
+   "check_target_ids": [
+    "GOAE:4"
+   ],
+   "current_labels": [
+    "Fremdanamnese / Unterweisung einer Bezugsperson"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 4"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r6",
+   "ordinal": 25,
+   "docx_table": 3,
+   "docx_row": 6,
+   "literal_original_cells": [
+    "5",
+    "Symptombezogene Untersuchung",
+    "",
+    "Nicht neben Ziffer 6-8"
+   ],
+   "original_code": "5",
+   "original_label": "Symptombezogene Untersuchung",
+   "original_text": "5 | Symptombezogene Untersuchung |  | Nicht neben Ziffer 6-8",
+   "system": "GOAE",
+   "canonical_codes": [
+    "5"
+   ],
+   "check_target_ids": [
+    "GOAE:5"
+   ],
+   "current_labels": [
+    "Symptombezogene Untersuchung"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 5"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r7",
+   "ordinal": 26,
+   "docx_table": 3,
+   "docx_row": 7,
+   "literal_original_cells": [
+    "6",
+    "Vollständige körperliche Untersuchung",
+    "Mind. Untersucht: Augen, ges. HNO, Nieren, Gefäßstatus",
+    "Nicht neben 5,7 und 8"
+   ],
+   "original_code": "6",
+   "original_label": "Vollständige körperliche Untersuchung",
+   "original_text": "6 | Vollständige körperliche Untersuchung | Mind. Untersucht: Augen, ges. HNO, Nieren, Gefäßstatus | Nicht neben 5,7 und 8",
+   "system": "GOAE",
+   "canonical_codes": [
+    "6"
+   ],
+   "check_target_ids": [
+    "GOAE:6"
+   ],
+   "current_labels": [
+    "Vollständige Untersuchung mindestens eines Organsystems (Nr. 6)"
+   ],
+   "action": "correct",
+   "rule_notes": "Vollständige Untersuchung mindestens eines der aufgelisteten Organsysteme; die Untersuchung der aufgeführten Systeme ist nicht kumulativ erforderlich.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 6"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r8",
+   "ordinal": 27,
+   "docx_table": 3,
+   "docx_row": 8,
+   "literal_original_cells": [
+    "7",
+    "Untersuchung Herz/Lunge / Abdomen",
+    "Mind. Untersucht: Hautorgane, Brustorgane, Bauchorgane,",
+    "Nicht neben 5,6,8"
+   ],
+   "original_code": "7",
+   "original_label": "Untersuchung Herz/Lunge / Abdomen",
+   "original_text": "7 | Untersuchung Herz/Lunge / Abdomen | Mind. Untersucht: Hautorgane, Brustorgane, Bauchorgane, | Nicht neben 5,6,8",
+   "system": "GOAE",
+   "canonical_codes": [
+    "7"
+   ],
+   "check_target_ids": [
+    "GOAE:7"
+   ],
+   "current_labels": [
+    "Vollständige Untersuchung mindestens eines Organsystems (Nr. 7)"
+   ],
+   "action": "correct",
+   "rule_notes": "Vollständige Untersuchung mindestens eines der in Nr. 7 aufgeführten Organsysteme, einschließlich möglicher Haut- oder Bewegungsorgane.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 7"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r9",
+   "ordinal": 28,
+   "docx_table": 3,
+   "docx_row": 9,
+   "literal_original_cells": [
+    "8",
+    "Untersuchung Ganzkörperstatus",
+    "Beinhaltet: Schleimhäute, Brust/Bauchorgan, kleine neurologische Untersuchung",
+    "Nicht neben 5,6"
+   ],
+   "original_code": "8",
+   "original_label": "Untersuchung Ganzkörperstatus",
+   "original_text": "8 | Untersuchung Ganzkörperstatus | Beinhaltet: Schleimhäute, Brust/Bauchorgan, kleine neurologische Untersuchung | Nicht neben 5,6",
+   "system": "GOAE",
+   "canonical_codes": [
+    "8"
+   ],
+   "check_target_ids": [
+    "GOAE:8"
+   ],
+   "current_labels": [
+    "Ganzkörperstatus"
+   ],
+   "action": "correct",
+   "rule_notes": "Ausschluss neben 5, 6, 7 und/oder 800; Ganzkörperstatus enthält auch Haut und Stütz-/Bewegungsorgane.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 8"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r10",
+   "ordinal": 29,
+   "docx_table": 3,
+   "docx_row": 10,
+   "literal_original_cells": [
+    "B,C,D, K1",
+    "Zuschläge ",
+    "mit den einfachen Grundsatz neben den Beratungs- und Untersuchungsziffern",
+    ""
+   ],
+   "original_code": "B,C ,D, K1",
+   "original_label": "Zuschläge ",
+   "original_text": "B,C ,D, K1 | Zuschläge  | mit den einfachen Grundsatz  neben den Beratungs- und Untersuchungsziffern | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "B",
+    "C",
+    "D",
+    "K1"
+   ],
+   "check_target_ids": [
+    "GOAE:B",
+    "GOAE:C",
+    "GOAE:D",
+    "GOAE:K1"
+   ],
+   "current_labels": [
+    "Zuschlag 20–22 / 6–8 Uhr, außerhalb der Sprechstunde",
+    "Zuschlag 22–6 Uhr",
+    "Zuschlag Samstag / Sonntag / Feiertag",
+    "Untersuchungszuschlag vor Vollendung des 4. Lebensjahres"
+   ],
+   "action": "correct",
+   "rule_notes": "Schreibweise kanonisch normalisiert (B,C ,D, K1 → B,C,D,K1). Sammelüberschrift für vier getrennte Zuschläge; keine eigene Gebührennummer und kein zusätzlich abrechenbarer Sammelposten.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B.II; Zuschläge A bis D und K1"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": true,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r11",
+   "ordinal": 30,
+   "docx_table": 3,
+   "docx_row": 11,
+   "literal_original_cells": [
+    "B",
+    "Zwischen 20 – 22:00 oder 6 – 8:00",
+    "",
+    ""
+   ],
+   "original_code": "B",
+   "original_label": "Zwischen 20 – 22:00 oder 6 – 8:00",
+   "original_text": "B | Zwischen 20 – 22:00 oder 6 – 8:00 |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "B"
+   ],
+   "check_target_ids": [
+    "GOAE:B"
+   ],
+   "current_labels": [
+    "Zuschlag 20–22 / 6–8 Uhr, außerhalb der Sprechstunde"
+   ],
+   "action": "correct",
+   "rule_notes": "Zusätzlich außerhalb der Sprechstunde; übergeordnete Zuschlagsregeln beachten.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer B"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r12",
+   "ordinal": 31,
+   "docx_table": 3,
+   "docx_row": 12,
+   "literal_original_cells": [
+    "C",
+    "Zwischen 22:00 – 06:00",
+    "",
+    ""
+   ],
+   "original_code": "C",
+   "original_label": "Zwischen 22:00 – 06:00",
+   "original_text": "C | Zwischen 22:00 – 06:00 |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "C"
+   ],
+   "check_target_ids": [
+    "GOAE:C"
+   ],
+   "current_labels": [
+    "Zuschlag 22–6 Uhr"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer C"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r13",
+   "ordinal": 32,
+   "docx_table": 3,
+   "docx_row": 13,
+   "literal_original_cells": [
+    "D",
+    "Für Samstag/ Sonntag oder Feiertagen",
+    "",
+    "Kombinierbar mit B + C"
+   ],
+   "original_code": "D",
+   "original_label": "Für Samstag/ Sonntag oder Feiertagen",
+   "original_text": "D | Für Samstag/ Sonntag oder Feiertagen |  | Kombinierbar mit B + C",
+   "system": "GOAE",
+   "canonical_codes": [
+    "D"
+   ],
+   "check_target_ids": [
+    "GOAE:D"
+   ],
+   "current_labels": [
+    "Zuschlag Samstag / Sonntag / Feiertag"
+   ],
+   "action": "correct",
+   "rule_notes": "D ist unter den jeweiligen Voraussetzungen mit B oder C kombinierbar; B und C sind untereinander ausgeschlossen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer D"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r14",
+   "ordinal": 33,
+   "docx_table": 3,
+   "docx_row": 14,
+   "literal_original_cells": [
+    "K1",
+    "Zuschlag Kinder",
+    "Bis zum vollendeten 4. Lebensjahr",
+    ""
+   ],
+   "original_code": "K1",
+   "original_label": "Zuschlag Kinder",
+   "original_text": "K1 | Zuschlag Kinder | Bis zum vollendeten 4. Lebensjahr | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "K1"
+   ],
+   "check_target_ids": [
+    "GOAE:K1"
+   ],
+   "current_labels": [
+    "Untersuchungszuschlag vor Vollendung des 4. Lebensjahres"
+   ],
+   "action": "correct",
+   "rule_notes": "Nur zu Untersuchungen 5, 6, 7 oder 8; vor Vollendung des 4. Lebensjahres.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer K1"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r15",
+   "ordinal": 34,
+   "docx_table": 3,
+   "docx_row": 15,
+   "literal_original_cells": [
+    "70",
+    "Kurze Bescheinigung, AU",
+    "",
+    "Nicht neben 95,96"
+   ],
+   "original_code": "70",
+   "original_label": "Kurze Bescheinigung, AU",
+   "original_text": "70 | Kurze Bescheinigung, AU |  | Nicht neben 95,96",
+   "system": "GOAE",
+   "canonical_codes": [
+    "70"
+   ],
+   "check_target_ids": [
+    "GOAE:70"
+   ],
+   "current_labels": [
+    "Kurze Bescheinigung / Arbeitsunfähigkeitsbescheinigung"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 70"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r16",
+   "ordinal": 35,
+   "docx_table": 3,
+   "docx_row": 16,
+   "literal_original_cells": [
+    "75",
+    "Ausführlicher Befund",
+    "Krankheits-Befundbericht",
+    ""
+   ],
+   "original_code": "75",
+   "original_label": "Ausführlicher Befund",
+   "original_text": "75 | Ausführlicher Befund | Krankheits-Befundbericht | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "75"
+   ],
+   "check_target_ids": [
+    "GOAE:75"
+   ],
+   "current_labels": [
+    "Ausführlicher Krankheits- und Befundbericht"
+   ],
+   "action": "correct",
+   "rule_notes": "Ein einfacher Arztbrief oder eine Befundmitteilung genügt nicht automatisch; ausführlicher Bericht mit Anamnese, Befunden, epikritischer Bewertung.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 75"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r17",
+   "ordinal": 36,
+   "docx_table": 3,
+   "docx_row": 17,
+   "literal_original_cells": [
+    "60",
+    "Konsilarische Erörtung",
+    "",
+    "Beispiel: Rückfrage zum Pat. bezüglich eines UC Problem der ärztlichen Kollegen. Nicht neben 5 "
+   ],
+   "original_code": "60",
+   "original_label": "Konsilarische   Erörtung",
+   "original_text": "60 | Konsilarische   Erörtung |  | Beispiel: Rückfrage zum Pat. bezüglich eines UC Problem der ärztlichen Kollegen . Nicht neben 5 ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "60"
+   ],
+   "check_target_ids": [
+    "GOAE:60"
+   ],
+   "current_labels": [
+    "Konsiliarische Erörterung zwischen Ärzten"
+   ],
+   "action": "correct",
+   "rule_notes": "Liquidationsberechtigung und persönlicher Patientenkontakt erforderlich; keine gleichen Krankenhausabteilungen oder Gemeinschaftspraxen und keine routinemäßige Übergabe-/Teambesprechung. Ein pauschaler Ausschluss neben Nr. 5 steht bei Nr. 60 nicht.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 60"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r18",
+   "ordinal": 37,
+   "docx_table": 3,
+   "docx_row": 18,
+   "literal_original_cells": [
+    "200",
+    "Verband",
+    "",
+    ""
+   ],
+   "original_code": "200",
+   "original_label": "Verband",
+   "original_text": "200 | Verband |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "200"
+   ],
+   "check_target_ids": [
+    "GOAE:200"
+   ],
+   "current_labels": [
+    "Verband (Ausnahmen beachten)"
+   ],
+   "action": "correct",
+   "rule_notes": "Schnell-/Sprühverbände, Augen-/Ohrenklappen und Dreiecktücher ausgenommen. Ein Wundverband im Zusammenhang mit derselben operativen Leistung (auch Ätzung/Fremdkörperentfernung), Punktion, Infusion, Transfusion oder Injektion ist bereits Bestandteil dieser Leistung. Keine pauschale Sperre für einen davon unabhängigen, separat belegten Verband an anderer Stelle oder in anderem Leistungskontext. Quelle: GOÄ C.I Allgemeine Bestimmungen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 200"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Schnell-/Sprühverbände, Augen-/Ohrenklappen und Dreiecktücher ausgenommen. Ein Wundverband im Zusammenhang mit derselben operativen Leistung (auch Ätzung/Fremdkörperentfernung), Punktion, Infusion, Transfusion oder Injektion ist bereits Bestandteil dieser Leistung. Keine pauschale Sperre für einen davon unabhängigen, separat belegten Verband an anderer Stelle oder in anderem Leistungskontext. Quelle: GOÄ C.I Allgemeine Bestimmungen."
+  },
+  {
+   "id": "original-t3-r19",
+   "ordinal": 38,
+   "docx_table": 3,
+   "docx_row": 19,
+   "literal_original_cells": [
+    "204",
+    "Kopf oder Rumpfverband",
+    "",
+    ""
+   ],
+   "original_code": "204",
+   "original_label": "Kopf oder Rumpfverband",
+   "original_text": "204 | Kopf oder Rumpfverband |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "204"
+   ],
+   "check_target_ids": [
+    "GOAE:204"
+   ],
+   "current_labels": [
+    "Zirkulärer Kopf-/Rumpfverband, stabilisierender / Kompressionsverband"
+   ],
+   "action": "correct",
+   "rule_notes": "Auch bestimmte stabilisierende Verbände und Kompressionsverband erfasst; genaue Leistungslegende verwenden.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 204"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r20",
+   "ordinal": 39,
+   "docx_table": 3,
+   "docx_row": 20,
+   "literal_original_cells": [
+    "250",
+    "Blutentnahme",
+    "",
+    ""
+   ],
+   "original_code": "250",
+   "original_label": "Blutentnahme",
+   "original_text": "250 | Blutentnahme |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "250"
+   ],
+   "check_target_ids": [
+    "GOAE:250"
+   ],
+   "current_labels": [
+    "Venöse Blutentnahme"
+   ],
+   "action": "correct",
+   "rule_notes": "Tatsächliche venöse Blutentnahme mittels Spritze, Kanüle oder Katheter. Reine Gefäßpunktion zur Anlage eines Infusionszugangs ist keine gesonderte Blutentnahme und bei 270–287 enthalten. Eine separat entnommene venöse Blutprobe kann unabhängig von der Infusion zu prüfen sein; gleichzeitige Infusion allein führt nicht zu einem pauschalen Ausschluss der 250.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 250"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Tatsächliche venöse Blutentnahme mittels Spritze, Kanüle oder Katheter. Reine Gefäßpunktion zur Anlage eines Infusionszugangs ist keine gesonderte Blutentnahme und bei 270–287 enthalten. Eine separat entnommene venöse Blutprobe kann unabhängig von der Infusion zu prüfen sein; gleichzeitige Infusion allein führt nicht zu einem pauschalen Ausschluss der 250."
+  },
+  {
+   "id": "original-t3-r21",
+   "ordinal": 40,
+   "docx_table": 3,
+   "docx_row": 21,
+   "literal_original_cells": [
+    "252",
+    "Injektion s.c. oder i.m.",
+    "",
+    ""
+   ],
+   "original_code": "252",
+   "original_label": "In j ektion  s.c . oder  i.m .",
+   "original_text": "252 | In j ektion  s.c . oder  i.m . |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "252"
+   ],
+   "check_target_ids": [
+    "GOAE:252"
+   ],
+   "current_labels": [
+    "Injektion subkutan / submukös / intrakutan / intramuskulär"
+   ],
+   "action": "correct",
+   "rule_notes": "Die amtliche Legende umfasst Injektionen subkutan, submukös, intrakutan oder intramuskulär; die Ursprungskurzbezeichnung s.c./i.m. ist unvollständig.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 252"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Die amtliche Legende umfasst Injektionen subkutan, submukös, intrakutan oder intramuskulär; die Ursprungskurzbezeichnung s.c./i.m. ist unvollständig."
+  },
+  {
+   "id": "original-t3-r22",
+   "ordinal": 41,
+   "docx_table": 3,
+   "docx_row": 22,
+   "literal_original_cells": [
+    "253",
+    "Injektion i.v.",
+    "",
+    ""
+   ],
+   "original_code": "253",
+   "original_label": "Injektion  i.v.",
+   "original_text": "253 | Injektion  i.v. |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "253"
+   ],
+   "check_target_ids": [
+    "GOAE:253"
+   ],
+   "current_labels": [
+    "Intravenöse Injektion"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 253"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r23",
+   "ordinal": 42,
+   "docx_table": 3,
+   "docx_row": 23,
+   "literal_original_cells": [
+    "270",
+    "Infusion s.c.",
+    "",
+    ""
+   ],
+   "original_code": "270",
+   "original_label": "Infusion  s.c .",
+   "original_text": "270 | Infusion  s.c . |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "270"
+   ],
+   "check_target_ids": [
+    "GOAE:270"
+   ],
+   "current_labels": [
+    "Subkutane Infusion"
+   ],
+   "action": "correct",
+   "rule_notes": "Subkutane Infusion, höchstens einmal je Behandlungstag. Erforderliche Gefäßpunktionen sind Bestandteil der Leistungen 270–287. Eine tatsächlich separate venöse Blutentnahme ist davon zu unterscheiden und nicht bloß wegen einer gleichzeitig erbrachten Infusion ausgeschlossen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 270"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Subkutane Infusion, höchstens einmal je Behandlungstag. Erforderliche Gefäßpunktionen sind Bestandteil der Leistungen 270–287. Eine tatsächlich separate venöse Blutentnahme ist davon zu unterscheiden und nicht bloß wegen einer gleichzeitig erbrachten Infusion ausgeschlossen."
+  },
+  {
+   "id": "original-t3-r24",
+   "ordinal": 43,
+   "docx_table": 3,
+   "docx_row": 24,
+   "literal_original_cells": [
+    "271",
+    "Infusion i.v. bis 30min",
+    "",
+    ""
+   ],
+   "original_code": "271",
+   "original_label": "Infusion  i.v.  bis 30min",
+   "original_text": "271 | Infusion  i.v.  bis 30min |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "271"
+   ],
+   "check_target_ids": [
+    "GOAE:271"
+   ],
+   "current_labels": [
+    "Intravenöse Infusion bis 30 Minuten"
+   ],
+   "action": "correct",
+   "rule_notes": "Intravenöse Infusion bis 30 Minuten Dauer. Je Gefäßzugang einmal, insgesamt höchstens zweimal je Behandlungstag; ein zweiter Ansatz setzt gesonderte Punktionen verschiedener Blutgefäße voraus. 271–276 nicht nebeneinander. Erforderliche Gefäßpunktionen sind bei 270–287 enthalten; keine pauschale Sperre einer tatsächlich separat belegten venösen Blutprobe nach 250.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 271"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Intravenöse Infusion bis 30 Minuten Dauer. Je Gefäßzugang einmal, insgesamt höchstens zweimal je Behandlungstag; ein zweiter Ansatz setzt gesonderte Punktionen verschiedener Blutgefäße voraus. 271–276 nicht nebeneinander. Erforderliche Gefäßpunktionen sind bei 270–287 enthalten; keine pauschale Sperre einer tatsächlich separat belegten venösen Blutprobe nach 250."
+  },
+  {
+   "id": "original-t3-r25",
+   "ordinal": 44,
+   "docx_table": 3,
+   "docx_row": 25,
+   "literal_original_cells": [
+    "375",
+    "Impfung",
+    "Einschließlich Eintragung in den Impfpass",
+    ""
+   ],
+   "original_code": "375",
+   "original_label": "Impfung",
+   "original_text": "375 | Impfung | Einschließlich Eintragung in den Impfpass | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "375"
+   ],
+   "check_target_ids": [
+    "GOAE:375"
+   ],
+   "current_labels": [
+    "Schutzimpfung i.m. / s.c., gegebenenfalls mit Impfpass-Eintragung"
+   ],
+   "action": "correct",
+   "rule_notes": "Schutzimpfung intramuskulär oder subkutan. Der Eintrag in den Impfpass ist gegebenenfalls eingeschlossen und keine zusätzliche zwingende Dokumentationsbedingung der GOÄ 375.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 375"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Schutzimpfung intramuskulär oder subkutan. Der Eintrag in den Impfpass ist gegebenenfalls eingeschlossen und keine zusätzliche zwingende Dokumentationsbedingung der GOÄ 375."
+  },
+  {
+   "id": "original-t3-r26",
+   "ordinal": 45,
+   "docx_table": 3,
+   "docx_row": 26,
+   "literal_original_cells": [
+    "377",
+    "Zusatzinjektion",
+    "Bei Parallelimpfung ( Tetanus + Inlfuenza )",
+    ""
+   ],
+   "original_code": "377",
+   "original_label": "Zusatzinjektion",
+   "original_text": "377 | Zusatzinjektion | Bei Parallelimpfung  ( Tetanus  +  Inlfuenza  ) | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "377"
+   ],
+   "check_target_ids": [
+    "GOAE:377"
+   ],
+   "current_labels": [
+    "Zusatzinjektion bei Parallelimpfung"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 377"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r27",
+   "ordinal": 46,
+   "docx_table": 3,
+   "docx_row": 27,
+   "literal_original_cells": [
+    "410",
+    "Sonographie",
+    "Ein Organ",
+    ""
+   ],
+   "original_code": "410",
+   "original_label": "Sonographie",
+   "original_text": "410 | Sonographie | Ein Organ | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "410"
+   ],
+   "check_target_ids": [
+    "GOAE:410"
+   ],
+   "current_labels": [
+    "Ultraschalluntersuchung eines Organs"
+   ],
+   "action": "correct",
+   "rule_notes": "Gezielte Ultraschalluntersuchung eines Organs mit Differenzierung der Organstrukturen in mindestens zwei Ebenen (GOÄ C.VI Nr. 7). Die damit verbundene bloße Darstellung von Nachbarorganen ist eingeschlossen. Organ in der Rechnung angeben; je Sitzung einmal; nicht neben einer weiteren Basisleistung 410–418.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 410"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Gezielte Ultraschalluntersuchung eines Organs mit Differenzierung der Organstrukturen in mindestens zwei Ebenen (GOÄ C.VI Nr. 7). Die damit verbundene bloße Darstellung von Nachbarorganen ist eingeschlossen. Organ in der Rechnung angeben; je Sitzung einmal; nicht neben einer weiteren Basisleistung 410–418."
+  },
+  {
+   "id": "original-t3-r28",
+   "ordinal": 47,
+   "docx_table": 3,
+   "docx_row": 28,
+   "literal_original_cells": [
+    "420",
+    "Sonographie",
+    "Bis zu 3 weiteren Organen",
+    "Zusammen mit 410"
+   ],
+   "original_code": "420",
+   "original_label": "Sonographie",
+   "original_text": "420 | Sonographie | Bis zu 3 weiteren Organen | Zusammen mit 410",
+   "system": "GOAE",
+   "canonical_codes": [
+    "420"
+   ],
+   "check_target_ids": [
+    "GOAE:420"
+   ],
+   "current_labels": [
+    "Je weiteres sonographisch untersuchtes Organ, höchstens 3-mal"
+   ],
+   "action": "correct",
+   "rule_notes": "Je zusätzlich gezielt untersuchtem Organ, höchstens dreimal je Sitzung, im Anschluss an eine Basisleistung 410–418. Auch das zusätzliche Organ muss mit Differenzierung der Strukturen in mindestens zwei Ebenen untersucht sein. Die beiläufige Darstellung eines Nachbarorgans ist bereits in der gezielten Organuntersuchung enthalten und keine zusätzliche 420. Organe in der Rechnung angeben.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 420"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Je zusätzlich gezielt untersuchtem Organ, höchstens dreimal je Sitzung, im Anschluss an eine Basisleistung 410–418. Auch das zusätzliche Organ muss mit Differenzierung der Strukturen in mindestens zwei Ebenen untersucht sein. Die beiläufige Darstellung eines Nachbarorgans ist bereits in der gezielten Organuntersuchung enthalten und keine zusätzliche 420. Organe in der Rechnung angeben."
+  },
+  {
+   "id": "original-t3-r29",
+   "ordinal": 48,
+   "docx_table": 3,
+   "docx_row": 29,
+   "literal_original_cells": [
+    "401",
+    "Duplex",
+    "Zuschlag zu 410",
+    ""
+   ],
+   "original_code": "401",
+   "original_label": "Duplex",
+   "original_text": "401 | Duplex | Zuschlag zu 410 | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "401"
+   ],
+   "check_target_ids": [
+    "GOAE:401"
+   ],
+   "current_labels": [
+    "Duplex-Zuschlag zu Nr. 410 bis 418"
+   ],
+   "action": "correct",
+   "rule_notes": "Zusätzliche Anwendung des Duplex-Verfahrens, gegebenenfalls mit Farbkodierung, zu einer zulässigen Basisleistung 410–418. Nicht neben 406, 422–424, 644, 645, 649 oder 1754. Höchstens einmal je Sitzung und nur einfacher Gebührensatz; tatsächliche Duplexanwendung und passende Basisleistung erforderlich.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 401"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null,
+   "correction_action": "correct",
+   "correction_rule_notes": "Zusätzliche Anwendung des Duplex-Verfahrens, gegebenenfalls mit Farbkodierung, zu einer zulässigen Basisleistung 410–418. Nicht neben 406, 422–424, 644, 645, 649 oder 1754. Höchstens einmal je Sitzung und nur einfacher Gebührensatz; tatsächliche Duplexanwendung und passende Basisleistung erforderlich."
+  },
+  {
+   "id": "original-t3-r30",
+   "ordinal": 49,
+   "docx_table": 3,
+   "docx_row": 30,
+   "literal_original_cells": [
+    "602",
+    "Pulsoxymeter",
+    "",
+    ""
+   ],
+   "original_code": "602",
+   "original_label": "Pulsoxymeter",
+   "original_text": "602 | Pulsoxymeter |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "602"
+   ],
+   "check_target_ids": [
+    "GOAE:602"
+   ],
+   "current_labels": [
+    "Oxymetrie (Sauerstoffsättigung)"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 602"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r31",
+   "ordinal": 50,
+   "docx_table": 3,
+   "docx_row": 31,
+   "literal_original_cells": [
+    "650",
+    "Notfall EKG",
+    "Zur Feststellung einer Rhythmusstörung",
+    ""
+   ],
+   "original_code": "650",
+   "original_label": "Notfall EKG",
+   "original_text": "650 | Notfall EKG | Zur Feststellung einer Rhythmusstörung | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "650"
+   ],
+   "check_target_ids": [
+    "GOAE:650"
+   ],
+   "current_labels": [
+    "EKG zur Rhythmusstörungsdiagnostik / Verlaufskontrolle"
+   ],
+   "action": "correct",
+   "rule_notes": "Rhythmusstörungsdiagnostik und/oder Verlaufskontrolle, ggf. Notfall-EKG; nicht jedes in einer Notaufnahme geschriebene EKG ist dadurch Nr. 650.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "F. Innere Medizin, Kinderheilkunde, Dermatologie; Nummer 650"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r32",
+   "ordinal": 51,
+   "docx_table": 3,
+   "docx_row": 32,
+   "literal_original_cells": [
+    "651",
+    "Ruhe EKG",
+    "mit mindestens 9 Ableitungen",
+    ""
+   ],
+   "original_code": "651",
+   "original_label": "Ruhe EKG",
+   "original_text": "651 | Ruhe EKG | mit mindestens 9 Ableitungen | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "651"
+   ],
+   "check_target_ids": [
+    "GOAE:651"
+   ],
+   "current_labels": [
+    "Ruhe-EKG, mindestens 9 Ableitungen"
+   ],
+   "action": "correct",
+   "rule_notes": "Diese Angabe ist grundsätzlich passend; zusätzlich gemeinsamer Ausschluss 650 bis 653 beachten.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "F. Innere Medizin, Kinderheilkunde, Dermatologie; Nummer 651"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r33",
+   "ordinal": 52,
+   "docx_table": 3,
+   "docx_row": 33,
+   "literal_original_cells": [
+    "3511",
+    "Urinstix oder BZ",
+    "",
+    ""
+   ],
+   "original_code": "3511",
+   "original_label": "Urinstix  oder BZ",
+   "original_text": "3511 | Urinstix  oder BZ |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "3511"
+   ],
+   "check_target_ids": [
+    "GOAE:3511"
+   ],
+   "current_labels": [
+    "Visuell ausgewerteter Reagenztest (z. B. Urinstix)"
+   ],
+   "action": "correct",
+   "rule_notes": "Visuelle Reagenzauswertung; mehrfach messender Testträger nur einmal. Eine apparative Glukosemessung ist nicht automatisch Nr. 3511; auch 3514/3560 und die Laborbedingungen prüfen. Duplikat zu einem Katalogeintrag zusammengeführt.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "M. Laboratoriumsuntersuchungen; Nummer 3511"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r34",
+   "ordinal": 53,
+   "docx_table": 3,
+   "docx_row": 34,
+   "literal_original_cells": [
+    "209",
+    "Salben, Cremes, Lösungen, Puder",
+    "Bei bek. Hauterkrankungen",
+    ""
+   ],
+   "original_code": "209",
+   "original_label": "Salben, Cremes, Lösungen, Puder",
+   "original_text": "209 | Salben, Cremes, Lösungen, Puder | Bei  bek . Hauterkrankungen | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "209"
+   ],
+   "check_target_ids": [
+    "GOAE:209"
+   ],
+   "current_labels": [
+    "Großflächiges Auftragen von Externa auf mindestens eine Körperregion"
+   ],
+   "action": "correct",
+   "rule_notes": "Großflächiges Auftragen zur Behandlung mindestens einer Körperregion; bloße Verordnung oder kleines Auftragen genügt nicht automatisch.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 209"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r35",
+   "ordinal": 54,
+   "docx_table": 3,
+   "docx_row": 35,
+   "literal_original_cells": [
+    "2000",
+    "Erstversorgung einer kleinen Wunde",
+    "",
+    ""
+   ],
+   "original_code": "2000",
+   "original_label": "Erstversorgung einer kleinen Wunde",
+   "original_text": "2000 | Erstversorgung einer kleinen Wunde |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2000"
+   ],
+   "check_target_ids": [
+    "GOAE:2000"
+   ],
+   "current_labels": [
+    "Erstversorgung einer kleinen Wunde"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2000"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r36",
+   "ordinal": 55,
+   "docx_table": 3,
+   "docx_row": 36,
+   "literal_original_cells": [
+    "2001",
+    "Versorgung einer kleinen Wunde einschl. Naht",
+    "",
+    ""
+   ],
+   "original_code": "2001",
+   "original_label": "Versorgung einer kleinen Wunde einschl. Naht",
+   "original_text": "2001 | Versorgung einer kleinen Wunde einschl. Naht |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2001"
+   ],
+   "check_target_ids": [
+    "GOAE:2001"
+   ],
+   "current_labels": [
+    "Versorgung einer kleinen Wunde einschließlich Naht"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2001"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r37",
+   "ordinal": 56,
+   "docx_table": 3,
+   "docx_row": 37,
+   "literal_original_cells": [
+    "2003",
+    "Versorgung einer großen / stark verunreinigte Wunde",
+    "",
+    ""
+   ],
+   "original_code": "2003",
+   "original_label": "Versorgung einer großen / stark verunreinigte Wunde",
+   "original_text": "2003 | Versorgung einer großen / stark verunreinigte Wunde |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2003"
+   ],
+   "check_target_ids": [
+    "GOAE:2003"
+   ],
+   "current_labels": [
+    "Erstversorgung einer großen / stark verunreinigten Wunde"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2003"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r38",
+   "ordinal": 57,
+   "docx_table": 3,
+   "docx_row": 38,
+   "literal_original_cells": [
+    "2004",
+    "Versorgung großer Wunde einschließlich Naht",
+    "",
+    ""
+   ],
+   "original_code": "2004",
+   "original_label": "Versorgung großer Wunde einschließlich Naht",
+   "original_text": "2004 | Versorgung großer Wunde einschließlich Naht |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2004"
+   ],
+   "check_target_ids": [
+    "GOAE:2004"
+   ],
+   "current_labels": [
+    "Versorgung einer großen Wunde einschließlich Naht"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2004"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r39",
+   "ordinal": 58,
+   "docx_table": 3,
+   "docx_row": 39,
+   "literal_original_cells": [
+    "2006",
+    "Behandlung einer entzündeten oder nicht primär heilenden Wunde",
+    "",
+    ""
+   ],
+   "original_code": "2006",
+   "original_label": "Behandlung einer entzündeten oder nicht primär heilenden Wunde",
+   "original_text": "2006 | Behandlung einer entzündeten oder nicht primär heilenden Wunde |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2006"
+   ],
+   "check_target_ids": [
+    "GOAE:2006"
+   ],
+   "current_labels": [
+    "Entzündete / nicht primär heilende Wunde"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2006"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r40",
+   "ordinal": 59,
+   "docx_table": 3,
+   "docx_row": 40,
+   "literal_original_cells": [
+    "2007",
+    "Klammer / Faden ex.",
+    "",
+    ""
+   ],
+   "original_code": "2007",
+   "original_label": "Klammer / Faden ex.",
+   "original_text": "2007 | Klammer / Faden ex. |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2007"
+   ],
+   "check_target_ids": [
+    "GOAE:2007"
+   ],
+   "current_labels": [
+    "Entfernung von Fäden / Klammern"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2007"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r41",
+   "ordinal": 60,
+   "docx_table": 3,
+   "docx_row": 41,
+   "literal_original_cells": [
+    "3511",
+    "Urinstix oder BZ",
+    "",
+    ""
+   ],
+   "original_code": "3 511",
+   "original_label": "U rinstix  oder BZ",
+   "original_text": "3 511 | U rinstix  oder BZ |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "3511"
+   ],
+   "check_target_ids": [
+    "GOAE:3511"
+   ],
+   "current_labels": [
+    "Visuell ausgewerteter Reagenztest (z. B. Urinstix)"
+   ],
+   "action": "correct",
+   "rule_notes": "Visuelle Reagenzauswertung; mehrfach messender Testträger nur einmal. Eine apparative Glukosemessung ist nicht automatisch Nr. 3511; auch 3514/3560 und die Laborbedingungen prüfen. Duplikat zu einem Katalogeintrag zusammengeführt. Zweiter Eintrag ist ein Listenduplikat, keine zusätzliche Ziffer.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "M. Laboratoriumsuntersuchungen; Nummer 3511"
+   },
+   "duplicate_occurrence": 2,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": "original-t3-r33"
+  },
+  {
+   "id": "original-t3-r42",
+   "ordinal": 61,
+   "docx_table": 3,
+   "docx_row": 42,
+   "literal_original_cells": [
+    "3710",
+    "BGA",
+    "",
+    ""
+   ],
+   "original_code": "3710",
+   "original_label": "BGA",
+   "original_text": "3710 | BGA |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "3710"
+   ],
+   "check_target_ids": [
+    "GOAE:3710"
+   ],
+   "current_labels": [
+    "Blutgasanalyse"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 3710"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r43",
+   "ordinal": 62,
+   "docx_table": 3,
+   "docx_row": 43,
+   "literal_original_cells": [
+    "3528",
+    "Schwangerschaftstest",
+    "",
+    ""
+   ],
+   "original_code": "3528",
+   "original_label": "Schwangerschaftstest",
+   "original_text": "3528 | Schwangerschaftstest |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "3528"
+   ],
+   "check_target_ids": [
+    "GOAE:3528"
+   ],
+   "current_labels": [
+    "Schwangerschaftstest (Nachweisgrenze < 500 U/l)"
+   ],
+   "action": "correct",
+   "rule_notes": "Nachweisgrenze kleiner als 500 U/l. Nr. 3529 ist die Variante mit Nachweisgrenze kleiner als 50 U/l.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "M. Laboratoriumsuntersuchungen; Nummer 3528"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r44",
+   "ordinal": 63,
+   "docx_table": 3,
+   "docx_row": 44,
+   "literal_original_cells": [
+    "2430",
+    "Eröffnung tiefliegenden Abszess",
+    "",
+    ""
+   ],
+   "original_code": "2430",
+   "original_label": "Eröffnung tiefliegenden Abszess",
+   "original_text": "2430 | Eröffnung tiefliegenden Abszess |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2430"
+   ],
+   "check_target_ids": [
+    "GOAE:2430"
+   ],
+   "current_labels": [
+    "Eröffnung eines tiefliegenden Abszesses"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2430"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  },
+  {
+   "id": "original-t3-r45",
+   "ordinal": 64,
+   "docx_table": 3,
+   "docx_row": 45,
+   "literal_original_cells": [
+    "2428",
+    "Eröffnung eines oberflächlichen Abszess",
+    "",
+    ""
+   ],
+   "original_code": "2428",
+   "original_label": "Eröffnung  eines oberflächlichen Abszess",
+   "original_text": "2428 | Eröffnung  eines oberflächlichen Abszess |  | ",
+   "system": "GOAE",
+   "canonical_codes": [
+    "2428"
+   ],
+   "check_target_ids": [
+    "GOAE:2428"
+   ],
+   "current_labels": [
+    "Eröffnung eines oberflächlichen Abszesses"
+   ],
+   "action": "keep",
+   "rule_notes": "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen.",
+   "source_ref": {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "section": "Nummer 2428"
+   },
+   "duplicate_occurrence": 1,
+   "display_as_original_group_heading_only": false,
+   "duplicate_of_position_id": null
+  }
+ ],
+ "check_targets": [
+  {
+   "id": "EBM:03000",
+   "system": "EBM",
+   "code": "03000",
+   "short_label": "Versichertenpauschale",
+   "official_label": "Versichertenpauschale",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_03000_r1",
+     "text": "Persönlicher Arzt-Patienten-Kontakt und/oder Arzt-Patienten- Kontakt im Rahmen einer Videosprechstunde gemäß Anlage 31b zum BMV-Ä,"
+    }
+   ],
+   "documentary_logic": {
+    "evidence": "EBM_03000_r1"
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 179,
+    "page_end": 180
+   },
+   "original_position_ids": [
+    "original-t1-r3"
+   ],
+   "rule_notes": [
+    "03000 ist die altersabhängige Versichertenpauschale; 03040 ist eine Zusatzpauschale und keine Altersvariante. Allgemeinmedizinisches KV-Profil berücksichtigen; im organisierten Notfalldienst gelten Notfallpauschalen."
+   ]
+  },
+  {
+   "id": "EBM:03230",
+   "system": "EBM",
+   "code": "03230",
+   "short_label": "Problemorientiertes Gespräch (je vollendete 10 Minuten)",
+   "official_label": "Problemorientiertes ärztliches Gespräch, das aufgrund von Art und Schwere der Erkrankung erforderlich ist",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_03230_r1",
+     "text": "Gespräch von mindestens 10 Minuten Dauer,"
+    },
+    {
+     "id": "EBM_03230_r2",
+     "text": "mit einem Patienten"
+    },
+    {
+     "id": "EBM_03230_r3",
+     "text": "einer Bezugsperson,"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_03230_r1"
+     },
+     {
+      "any": [
+       {
+        "evidence": "EBM_03230_r2"
+       },
+       {
+        "evidence": "EBM_03230_r3"
+       }
+      ]
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 199
+   },
+   "original_position_ids": [
+    "original-t1-r4"
+   ],
+   "rule_notes": [
+    "Je vollendete 10 Minuten, nicht eine allgemeine Zweifachregel unter 25 Minuten. Im Notfall/organisierten Notfalldienst ausgeschlossen; nur belegte Gesprächszeit und Kombinationsregeln berücksichtigen."
+   ]
+  },
+  {
+   "id": "EBM:35100",
+   "system": "EBM",
+   "code": "35100",
+   "short_label": "Psychosomatische differentialdiagnostische Klärung",
+   "official_label": "Differentialdiagnostische Klärung psychosomatischer Krankheitszustände",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_35100_r1",
+     "text": "Differentialdiagnostische Klärung psychosomatischer Krankheitszustände,"
+    },
+    {
+     "id": "EBM_35100_r2",
+     "text": "Schriftlicher Vermerk über ätiologische Zusammenhänge,"
+    },
+    {
+     "id": "EBM_35100_r3",
+     "text": "Dauer mindestens 15 Minuten"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_35100_r1"
+     },
+     {
+      "evidence": "EBM_35100_r2"
+     },
+     {
+      "evidence": "EBM_35100_r3"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 908,
+    "page_end": 909
+   },
+   "original_position_ids": [
+    "original-t1-r5"
+   ],
+   "rule_notes": [
+    "Mindestens 15 Minuten und schriftlicher Vermerk sind zutreffend; erforderlich ist die fachliche Befähigung gemäß § 7 Abs. 1 Psychotherapie-Vereinbarung. Der Begriff Ermächtigung ersetzt die Qualifikationsprüfung nicht. Ausschluss neben Notfallpauschalen, 03230 und 35110 beachten."
+   ]
+  },
+  {
+   "id": "EBM:35110",
+   "system": "EBM",
+   "code": "35110",
+   "short_label": "Psychosomatische verbale Intervention",
+   "official_label": "Verbale Intervention bei psychosomatischen Krankheitszuständen",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_35110_r1",
+     "text": "Verbale Intervention bei psychosomatischen Krankheitszuständen,"
+    },
+    {
+     "id": "EBM_35110_r2",
+     "text": "Systematische Nutzung der Arzt-Patienten-Interaktion,"
+    },
+    {
+     "id": "EBM_35110_r3",
+     "text": "Dauer mindestens 15 Minuten"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_35110_r1"
+     },
+     {
+      "evidence": "EBM_35110_r2"
+     },
+     {
+      "evidence": "EBM_35110_r3"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 909
+   },
+   "original_position_ids": [
+    "original-t1-r6"
+   ],
+   "rule_notes": [
+    "Mindestens 15 Minuten und höchstens dreimal täglich; qualifizierte psychosomatische Grundversorgung und zusätzliche Kontaktzeit bei Parallelleistungen prüfen. Keine Gleichsetzung einer langen Sitzung mit drei getrennten Interventionen."
+   ]
+  },
+  {
+   "id": "EBM:03360",
+   "system": "EBM",
+   "code": "03360",
+   "short_label": "Hausärztlich-geriatrisches Basisassessment",
+   "official_label": "Hausärztlich-geriatrisches Basisassessment",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_03360_r1",
+     "text": "Persönlicher Arzt-Patienten-Kontakt,"
+    },
+    {
+     "id": "EBM_03360_r2",
+     "text": "Erhebung und/oder Monitoring organbezogener und übergreifender motorischer, emotioneller und kognitiver Funktionseinschränkungen,"
+    },
+    {
+     "id": "EBM_03360_r3",
+     "text": "Beurteilung der Selbstversorgungsfähigkeiten mittels standardisierter, wissenschaftlich validierter Testverfahren (z. B. Barthel-Index, PGBA, IADL nach Lawton/Brody, geriatrisches Screening nach LACHS),"
+    },
+    {
+     "id": "EBM_03360_r4",
+     "text": "Beurteilung der Mobilität und Sturzgefahr durch standardisierte Testverfahren (z. B. Timed \"up & go\", Tandem-Stand, Esslinger Sturzrisikoassessment),"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_03360_r1"
+     },
+     {
+      "evidence": "EBM_03360_r2"
+     },
+     {
+      "evidence": "EBM_03360_r3"
+     },
+     {
+      "evidence": "EBM_03360_r4"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 205
+   },
+   "original_position_ids": [
+    "original-t1-r7"
+   ],
+   "rule_notes": [
+    "Ab 70 Jahren mit geriatrischer Morbidität und/oder Pflegegrad; unter 70 nur definierte Demenz-/Alzheimer-/schwere Parkinsondiagnosen. Standardisierte Selbstversorgungs- und Mobilitäts-/Sturztests obligat. Einmal im Behandlungsfall, höchstens zweimal im Krankheitsfall; nicht pauschal zweimal pro Kalenderjahr."
+   ]
+  },
+  {
+   "id": "EBM:32030",
+   "system": "EBM",
+   "code": "32030",
+   "short_label": "Orientierende Reagenzuntersuchung (kein Urin-Harnstreifentest)",
+   "official_label": "Orientierende Untersuchung",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "SynLab/externe Laborleistung voreingestellt; eigene POCT-/BGA-Erbringung und Berechtigung gesondert bestätigen.",
+   "ownership": "external_by_default_with_own_service_override",
+   "clinical_questions": [
+    {
+     "id": "EBM_32030_r1",
+     "text": "Orientierende Untersuchung mit visueller Auswertung mittels vorgefertigter"
+    },
+    {
+     "id": "EBM_32030_r2",
+     "text": "Reagenzträger"
+    },
+    {
+     "id": "EBM_32030_r3",
+     "text": "Reagenzzubereitungen"
+    },
+    {
+     "id": "EBM_32030_priority_not_a_urine_strip_test",
+     "text": "Die konkret zuzuordnende orientierende Reagenzuntersuchung ist ausdrücklich eine andere Untersuchung als Urin mittels Harnstreifentest; ein Urinstix darf diese Bedingung nicht erfüllen."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "all": [
+       {
+        "evidence": "EBM_32030_r1"
+       },
+       {
+        "any": [
+         {
+          "evidence": "EBM_32030_r2"
+         },
+         {
+          "evidence": "EBM_32030_r3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "evidence": "EBM_32030_priority_not_a_urine_strip_test"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 784,
+    "page_end": 785
+   },
+   "original_position_ids": [
+    "original-t1-r8"
+   ],
+   "rule_notes": [
+    "Die Kolleginnenbezeichnung 'Urinstatus mittels Teststreifen' ist fachlich falsch: 32030 ist eine orientierende Reagenzuntersuchung und ausdrücklich nicht für Urin mittels Harnstreifentest berechnungsfähig. Für einen Harnstreifentest kommt stattdessen 32033 nur bei Untersuchung von mindestens fünf der acht dort genannten Parameter in Betracht. Das Wort 'Urinstix' allein belegt diese Mindestzahl nicht. Eigene POCT-Erbringung und Berechtigung müssen belegt werden; keine automatische Freigabe aus einem externen Laborbefund."
+   ],
+   "exclusion_questions": [
+    {
+     "id": "EBM_32030_priority_excluded_urine_strip_performed",
+     "text": "Die für diesen Kandidaten herangezogene Reagenzuntersuchung war ein Harnstreifentest des Urins (Urinstix).",
+     "when_true": "block_this_candidate_even_when_other_conditions_match",
+     "note": "Die positive Feststellung des ausgeschlossenen Urin-Harnstreifentests sperrt 32030; ein anderer separat belegter Reagenztest wird dadurch nicht pauschal gesperrt."
+    }
+   ],
+   "corrected_intended_alternative": {
+    "id": "EBM:32033",
+    "label": "Harnstreifentest auf mindestens fünf der acht Parameter",
+    "allowed_parameters": [
+     "Eiweiß",
+     "Glukose",
+     "Erythrozyten",
+     "Leukozyten",
+     "Nitrit",
+     "pH-Wert",
+     "spezifisches Gewicht",
+     "Ketonkörper"
+    ],
+    "minimum_parameters": 5,
+    "do_not_infer_minimum_from": [
+     "Urinstix",
+     "Urinstatus",
+     "Urintest"
+    ],
+    "requires_own_performance_or_separate_ownership_confirmation": true,
+    "source_location": "EBM 2026/Q4, S. 785, GOP 32033"
+   }
+  },
+  {
+   "id": "EBM:32025",
+   "system": "EBM",
+   "code": "32025",
+   "short_label": "Quantitative Glucosebestimmung in eigener Praxis",
+   "official_label": "Glucose",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "SynLab/externe Laborleistung voreingestellt; eigene POCT-/BGA-Erbringung und Berechtigung gesondert bestätigen.",
+   "ownership": "external_by_default_with_own_service_override",
+   "clinical_questions": [
+    {
+     "id": "EBM_32025_service",
+     "text": "Glucose"
+    },
+    {
+     "id": "EBM_32025_priority_quantitative_glucose",
+     "text": "Im aktuellen Kontakt wurde eine quantitative Glucosebestimmung tatsächlich durchgeführt; eine rein qualitative/semiquantitative Reagenzprüfung genügt nicht."
+    },
+    {
+     "id": "EBM_32025_priority_own_ordering_practice",
+     "text": "Die quantitative Glucosebestimmung wurde in der Arztpraxis des Vertragsarztes erbracht, der sie veranlasst hat; sie ist nicht bloß ein beigefügter Wert eines externen Labors oder einer Laborgemeinschaft."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_32025_service"
+     },
+     {
+      "evidence": "EBM_32025_priority_quantitative_glucose"
+     },
+     {
+      "evidence": "EBM_32025_priority_own_ordering_practice"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 784
+   },
+   "original_position_ids": [
+    "original-t1-r9"
+   ],
+   "rule_notes": [
+    "Quantitative Glucosebestimmung. Nur bei Erbringung in der Arztpraxis des Vertragsarztes, der sie veranlasst hat; diese Erbringung wird angenommen, wenn das Ergebnis innerhalb einer Stunde nach Materialentnahme vorliegt. Nicht in Laborgemeinschaften abrechenbar. Ein beliebiger Glucosewert, insbesondere aus einem angehängten Fremdlabor-/BGA-Befund, beweist keine eigene gesonderte Leistung. Die amtliche Legende verlangt nicht ausdrücklich ausschließlich Vollblut. Ausschlüsse insbesondere neben 32057 sowie 01732/32880–32882 beachten."
+   ],
+   "method_notes": {
+    "whole_blood_only_is_not_an_official_requirement": true,
+    "one_hour_result_is_presumption_of_own_performance": true,
+    "do_not_turn_one_hour_presumption_into_an_absolute_duration_limit": true
+   }
+  },
+  {
+   "id": "SNR:89111",
+   "system": "SNR",
+   "code": "89111",
+   "short_label": "Influenza-Standardimpfung ab 60 Jahren",
+   "official_label": "Influenza (Standardimpfung) - Personen ab dem Alter von 60 Jahren",
+   "category": "vaccination",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "SNR:89111:clinical",
+     "text": "Tatsächliche Verabreichung der in dieser Zeile bezeichneten Schutzimpfung: Influenza (Standardimpfung) - Personen ab dem Alter von 60 Jahren"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "SNR:89111:clinical"
+     }
+    ]
+   },
+   "source_url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+   "source_location": {
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 1; SNR 89111"
+   },
+   "original_position_ids": [
+    "original-t1-r10"
+   ],
+   "rule_notes": [
+    "Nummer bestätigt: Influenza-Standardimpfung ab 60 Jahren. Regionale Vertragsgeltung, maßgebliche SI-RL und Leistungsdatum vor Freigabe prüfen. Standardindikation hat laut Quellenfußnote grundsätzlich Vorrang."
+   ]
+  },
+  {
+   "id": "SNR:89112",
+   "system": "SNR",
+   "code": "89112",
+   "short_label": "Influenza-Indikationsimpfung",
+   "official_label": "Influenza - Indikationsimpfung",
+   "category": "vaccination",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "SNR:89112:clinical",
+     "text": "Tatsächliche Verabreichung der in dieser Zeile bezeichneten Schutzimpfung: Influenza - Indikationsimpfung"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "SNR:89112:clinical"
+     }
+    ]
+   },
+   "source_url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+   "source_location": {
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 1; SNR 89112"
+   },
+   "original_position_ids": [
+    "original-t1-r11"
+   ],
+   "rule_notes": [
+    "Nummer bestätigt: Influenza-Indikationsimpfung. Die detaillierten Risikogruppen der Ursprungsliste müssen anhand der geltenden SI-RL/Impfvereinbarung geprüft werden; bloße Nummernbestätigung validiert diese Liste nicht vollständig."
+   ]
+  },
+  {
+   "id": "SNR:89112Y",
+   "system": "SNR",
+   "code": "89112Y",
+   "short_label": "Influenza bei beruflicher / gesetzlich erfasster Reiseindikation",
+   "official_label": "Influenza - berufliche bzw. Reiseindikation nach § 11 Abs. 3 SI-RL",
+   "category": "vaccination",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "SNR:89112Y:clinical",
+     "text": "Tatsächliche Verabreichung der in dieser Zeile bezeichneten Schutzimpfung: Influenza - berufliche bzw. Reiseindikation nach § 11 Abs. 3 SI-RL"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "SNR:89112Y:clinical"
+     }
+    ]
+   },
+   "source_url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+   "source_location": {
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 1; SNR 89112Y"
+   },
+   "original_position_ids": [
+    "original-t1-r12"
+   ],
+   "rule_notes": [
+    "Nummer bestätigt: berufliche beziehungsweise Reiseindikation nach § 11 Abs. 3 SI-RL. Die Tabellenzeile umfasst mehr als die berufliche Indikation in der Ursprungsliste; gesetzliche Reisevoraussetzungen und konkrete Vertragsgeltung prüfen."
+   ]
+  },
+  {
+   "id": "SNR:89201R",
+   "system": "SNR",
+   "code": "89201R",
+   "short_label": "Diphtherie-Tetanus (Td), Auffrischimpfung",
+   "official_label": "Diphtherie, Tetanus (Td) — Auffrischimpfung.",
+   "category": "vaccination",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "SNR:89201R:clinical",
+     "text": "Tatsächliche Verabreichung der in dieser Zeile bezeichneten Schutzimpfung: Diphtherie, Tetanus (Td)"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "SNR:89201R:clinical"
+     }
+    ]
+   },
+   "source_url": "https://www.kvno.de/fileadmin/shared/pdf/online/vertraege/impfungen/anlage2_schutzimpfung.pdf?v=1766072357",
+   "source_location": {
+    "section": "KV Nordrhein Schutzimpfungsvereinbarung, Anlage 2; Seite 2; SNR 89201R"
+   },
+   "original_position_ids": [
+    "original-t2-r1"
+   ],
+   "rule_notes": [
+    "Nummer bestätigt: Auffrischimpfung Diphtherie und Tetanus (Td). Kein allgemeiner Code für jede isolierte Tetanusauffrischung; für monovalentes Tetanus ist unter den jeweiligen Voraussetzungen 89124R vorgesehen. Regionale Vertragsgeltung und Leistungsdatum prüfen."
+   ]
+  },
+  {
+   "id": "EBM:02300",
+   "system": "EBM",
+   "code": "02300",
+   "short_label": "Kleinchirurgie / primäre Wundversorgung I",
+   "official_label": "Kleinchirurgischer Eingriff I und/oder primäre Wundversorgung und/oder Epilation",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_02300_r1",
+     "text": "Operativer Eingriff mit einer Dauer von bis zu 5 Minuten"
+    },
+    {
+     "id": "EBM_02300_r2",
+     "text": "Primäre Wundversorgung"
+    },
+    {
+     "id": "EBM_02300_r3",
+     "text": "Epilation durch Elektrokoagulation im Gesicht und/oder an den Händen bei krankhaftem und entstellendem Haarwuchs,"
+    }
+   ],
+   "documentary_logic": {
+    "any": [
+     {
+      "evidence": "EBM_02300_r1"
+     },
+     {
+      "evidence": "EBM_02300_r2"
+     },
+     {
+      "evidence": "EBM_02300_r3"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 158,
+    "page_end": 159
+   },
+   "original_position_ids": [
+    "original-t2-r2"
+   ],
+   "rule_notes": [
+    "Leistungsinhalt ist operativer Eingriff bis fünf Minuten und/oder primäre Wundversorgung und/oder definierte Epilation. Eine primäre Wundversorgung muss nicht zusätzlich als operativer Fünf-Minuten-Eingriff beschrieben werden; Tageshäufigkeit und Ausschlüsse ergänzen."
+   ]
+  },
+  {
+   "id": "EBM:02301",
+   "system": "EBM",
+   "code": "02301",
+   "short_label": "Kleinchirurgie II / primäre Wundversorgung mittels Naht",
+   "official_label": "Kleinchirurgischer Eingriff II und/oder primäre Wundversorgung mittels Naht",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_02301_r1",
+     "text": "Primäre Wundversorgung bei Säuglingen, Kleinkindern und Kindern"
+    },
+    {
+     "id": "EBM_02301_r2",
+     "text": "Primäre Wundversorgung mittels Naht und/oder Gewebekleber"
+    },
+    {
+     "id": "EBM_02301_r3",
+     "text": "Koagulation und/oder Kauterisation krankhafter Haut- und/oder Schleimhautveränderungen"
+    },
+    {
+     "id": "EBM_02301_r4",
+     "text": "Operative Entfernung einer oder mehrerer Geschwülste an der Harnröhrenmündung"
+    },
+    {
+     "id": "EBM_02301_r5",
+     "text": "Operative Entfernung eines unter der Oberfläche von Haut oder Schleimhaut gelegenen Fremdkörpers nach Aufsuchen durch Schnitt"
+    },
+    {
+     "id": "EBM_02301_r6",
+     "text": "Öffnung eines Körperkanalverschlusses an der Körperoberfläche oder Eröffnung eines Abszesses oder Exzision eines Furunkels"
+    },
+    {
+     "id": "EBM_02301_r7",
+     "text": "Verschiebeplastik zur Deckung eines Hautdefektes"
+    },
+    {
+     "id": "EBM_02301_r8",
+     "text": "Eröffnung eines subcutanen Panaritiums oder einer Paronychie,"
+    }
+   ],
+   "documentary_logic": {
+    "any": [
+     {
+      "evidence": "EBM_02301_r1"
+     },
+     {
+      "evidence": "EBM_02301_r2"
+     },
+     {
+      "evidence": "EBM_02301_r3"
+     },
+     {
+      "evidence": "EBM_02301_r4"
+     },
+     {
+      "evidence": "EBM_02301_r5"
+     },
+     {
+      "evidence": "EBM_02301_r6"
+     },
+     {
+      "evidence": "EBM_02301_r7"
+     },
+     {
+      "evidence": "EBM_02301_r8"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 159,
+    "page_end": 160
+   },
+   "original_position_ids": [
+    "original-t2-r3"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "EBM:33012",
+   "system": "EBM",
+   "code": "33012",
+   "short_label": "Schilddrüsensonographie",
+   "official_label": "Sonographische Untersuchung der Schilddrüse mittels B-Mode- Verfahren,",
+   "category": "ultrasound",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "do_not_infer_external_from_ultrasound_code",
+   "clinical_questions": [
+    {
+     "id": "EBM_33012_service",
+     "text": "Sonographische Untersuchung der Schilddrüse mittels B-Mode- Verfahren,"
+    },
+    {
+     "id": "EBM_33012_priority_organ_image_documentation",
+     "text": "Die untersuchten Organe bzw. Organregionen wurden bildlich dokumentiert, gegebenenfalls mehrere in einem Bild; dies ist für die aktuelle Ultraschallleistung belegt. Nur bei nicht gestauten Gallenwegen oder einer leeren Harnblase zur Restharnbestimmung darf die betreffende Ausnahme greifen."
+    },
+    {
+     "id": "EBM_33012_priority_patient_assigned_image_documentation",
+     "text": "Die Bilddokumentation der aktuellen Ultraschallleistung enthält eine eindeutige Patientenzuordnung bzw. Patientenidentifikation. Eine dokumentierte Formulierung wie 'Bilder mit Patientenzuordnung gespeichert' genügt; der Arztbrief muss keine Klarnamen oder konkrete Patientenkennung wiederholen."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_33012_service"
+     },
+     {
+      "evidence": "EBM_33012_priority_organ_image_documentation"
+     },
+     {
+      "evidence": "EBM_33012_priority_patient_assigned_image_documentation"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 845
+   },
+   "original_position_ids": [
+    "original-t2-r4"
+   ],
+   "rule_notes": [
+    "Schilddrüsensonographie grundsätzlich passend; erforderliche fachliche und apparative Genehmigung konkret für Leistungserbringer/Betriebsstätte prüfen. Die interne Frage nach Jens ist keine Abrechnungsregel. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation."
+   ],
+   "organizational_requirements": [
+    {
+     "id": "EBM_33012_ultrasound_authorization",
+     "text": "KV-Genehmigung nach Ultraschall-Vereinbarung für Leistungserbringer und relevante Leistung liegt vor.",
+     "source_location": "EBM 2026/Q4, Kapitel 33 Nr. 1, S. 843",
+     "do_not_infer_from_letter_content": true
+    }
+   ],
+   "additional_source_locations": [
+    "EBM 2026/Q4, Kapitel 33 Nr. 1–3, S. 843"
+   ]
+  },
+  {
+   "id": "EBM:33042",
+   "system": "EBM",
+   "code": "33042",
+   "short_label": "Abdomen-/Retroperitoneumsonographie (B-Mode)",
+   "official_label": "Sonographische Untersuchung des Abdomens oder dessen Organe und/oder des Retroperitoneums oder dessen Organe einschl. der Nieren mittels B-Mode-Verfahren,",
+   "category": "ultrasound",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "do_not_infer_external_from_ultrasound_code",
+   "clinical_questions": [
+    {
+     "id": "EBM_33042_service",
+     "text": "Sonographische Untersuchung des Abdomens oder dessen Organe und/oder des Retroperitoneums oder dessen Organe einschl. der Nieren mittels B-Mode-Verfahren,"
+    },
+    {
+     "id": "EBM_33042_priority_organ_image_documentation",
+     "text": "Die untersuchten Organe bzw. Organregionen wurden bildlich dokumentiert, gegebenenfalls mehrere in einem Bild; dies ist für die aktuelle Ultraschallleistung belegt. Nur bei nicht gestauten Gallenwegen oder einer leeren Harnblase zur Restharnbestimmung darf die betreffende Ausnahme greifen."
+    },
+    {
+     "id": "EBM_33042_priority_patient_assigned_image_documentation",
+     "text": "Die Bilddokumentation der aktuellen Ultraschallleistung enthält eine eindeutige Patientenzuordnung bzw. Patientenidentifikation. Eine dokumentierte Formulierung wie 'Bilder mit Patientenzuordnung gespeichert' genügt; der Arztbrief muss keine Klarnamen oder konkrete Patientenkennung wiederholen."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_33042_service"
+     },
+     {
+      "evidence": "EBM_33042_priority_organ_image_documentation"
+     },
+     {
+      "evidence": "EBM_33042_priority_patient_assigned_image_documentation"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 848,
+    "page_end": 849
+   },
+   "original_position_ids": [
+    "original-t2-r5"
+   ],
+   "rule_notes": [
+    "Abdomen/Retroperitoneum einschließlich Nieren mittels B-Mode; höchstens zweimal im Behandlungsfall zutreffend. Sonographiegenehmigung und vollständige Kombinationsregeln ergänzen. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation."
+   ],
+   "organizational_requirements": [
+    {
+     "id": "EBM_33042_ultrasound_authorization",
+     "text": "KV-Genehmigung nach Ultraschall-Vereinbarung für Leistungserbringer und relevante Leistung liegt vor.",
+     "source_location": "EBM 2026/Q4, Kapitel 33 Nr. 1, S. 843",
+     "do_not_infer_from_letter_content": true
+    }
+   ],
+   "additional_source_locations": [
+    "EBM 2026/Q4, Kapitel 33 Nr. 1–3, S. 843"
+   ]
+  },
+  {
+   "id": "EBM:33076",
+   "system": "EBM",
+   "code": "33076",
+   "short_label": "Venen einer Extremität, B-Mode, mindestens 8 Beschallungsstellen",
+   "official_label": "Sonographische Untersuchung der Venen einer Extremität mittels B- Mode-Verfahren von mindestens 8 Beschallungsstellen,",
+   "category": "ultrasound",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "do_not_infer_external_from_ultrasound_code",
+   "clinical_questions": [
+    {
+     "id": "EBM_33076_service",
+     "text": "Sonographische Untersuchung der Venen einer Extremität mittels B- Mode-Verfahren von mindestens 8 Beschallungsstellen,"
+    },
+    {
+     "id": "EBM_33076_priority_organ_image_documentation",
+     "text": "Die untersuchten Organe bzw. Organregionen wurden bildlich dokumentiert, gegebenenfalls mehrere in einem Bild; dies ist für die aktuelle Ultraschallleistung belegt. Nur bei nicht gestauten Gallenwegen oder einer leeren Harnblase zur Restharnbestimmung darf die betreffende Ausnahme greifen."
+    },
+    {
+     "id": "EBM_33076_priority_patient_assigned_image_documentation",
+     "text": "Die Bilddokumentation der aktuellen Ultraschallleistung enthält eine eindeutige Patientenzuordnung bzw. Patientenidentifikation. Eine dokumentierte Formulierung wie 'Bilder mit Patientenzuordnung gespeichert' genügt; der Arztbrief muss keine Klarnamen oder konkrete Patientenkennung wiederholen."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_33076_service"
+     },
+     {
+      "evidence": "EBM_33076_priority_organ_image_documentation"
+     },
+     {
+      "evidence": "EBM_33076_priority_patient_assigned_image_documentation"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 857
+   },
+   "original_position_ids": [
+    "original-t2-r6"
+   ],
+   "rule_notes": [
+    "Venen einer Extremität, B-Mode, mindestens acht Beschallungsstellen; kein allgemeiner Duplex-Code für Extremitäten. Zusätzlich sind Organbilddokumentation und eindeutige Patientenzuordnung im Bild obligat (EBM Kapitel 33 Nr. 2/3, S. 843); Ausnahme nur für nicht gestaute Gallenwege bzw. leere Harnblase bei Restharnbestimmung. Die Ultraschall-Genehmigung nach Nr. 1 ist davon getrennt und organisatorisch zu prüfen. Ein Textbefund allein beweist keine erfüllte Bilddokumentation."
+   ],
+   "organizational_requirements": [
+    {
+     "id": "EBM_33076_ultrasound_authorization",
+     "text": "KV-Genehmigung nach Ultraschall-Vereinbarung für Leistungserbringer und relevante Leistung liegt vor.",
+     "source_location": "EBM 2026/Q4, Kapitel 33 Nr. 1, S. 843",
+     "do_not_infer_from_letter_content": true
+    }
+   ],
+   "additional_source_locations": [
+    "EBM 2026/Q4, Kapitel 33 Nr. 1–3, S. 843"
+   ]
+  },
+  {
+   "id": "EBM:02100",
+   "system": "EBM",
+   "code": "02100",
+   "short_label": "Infusion, mindestens 10 Minuten",
+   "official_label": "Infusion",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_02100_r1",
+     "text": "Infusion"
+    },
+    {
+     "id": "EBM_02100_r2",
+     "text": "intravenös"
+    },
+    {
+     "id": "EBM_02100_r3",
+     "text": "in das Knochenmark"
+    },
+    {
+     "id": "EBM_02100_r4",
+     "text": "mittels Portsystem"
+    },
+    {
+     "id": "EBM_02100_r5",
+     "text": "intraarteriell"
+    },
+    {
+     "id": "EBM_02100_r6",
+     "text": "Dauer mindestens 10 Minuten"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_02100_r1"
+     },
+     {
+      "any": [
+       {
+        "evidence": "EBM_02100_r2"
+       },
+       {
+        "evidence": "EBM_02100_r3"
+       },
+       {
+        "evidence": "EBM_02100_r4"
+       },
+       {
+        "evidence": "EBM_02100_r5"
+       }
+      ]
+     },
+     {
+      "evidence": "EBM_02100_r6"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 153,
+    "page_end": 154
+   },
+   "original_position_ids": [
+    "original-t2-r7"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "EBM:02101",
+   "system": "EBM",
+   "code": "02101",
+   "short_label": "Definierte Infusionstherapie, mindestens 60 Minuten",
+   "official_label": "Infusionstherapie",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "EBM_02101_r1",
+     "text": "Intravasale Infusionstherapie mit Zytostatika, Virustatika, Antimykotika und/oder Antibiotika bei einem Kranken mit konsumierender Erkrankung (fortgeschrittenes Malignom, HIV- Erkrankung im Stadium AIDS)"
+    },
+    {
+     "id": "EBM_02101_r2",
+     "text": "Intraperitoneale bzw. intrapleurale Infusionstherapie bei einem Kranken mit konsumierender Erkrankung (z. B. fortgeschrittenes Malignom)"
+    },
+    {
+     "id": "EBM_02101_r3",
+     "text": "Intravasale Infusionstherapie mit monoklonalen Antikörperpräparaten"
+    },
+    {
+     "id": "EBM_02101_r4",
+     "text": "Intravasale Infusionstherapie mit Immunglobulinen,"
+    },
+    {
+     "id": "EBM_02101_r5",
+     "text": "Dauer mind. 60 Minuten"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "any": [
+       {
+        "evidence": "EBM_02101_r1"
+       },
+       {
+        "evidence": "EBM_02101_r2"
+       },
+       {
+        "evidence": "EBM_02101_r3"
+       },
+       {
+        "evidence": "EBM_02101_r4"
+       }
+      ]
+     },
+     {
+      "evidence": "EBM_02101_r5"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 154
+   },
+   "original_position_ids": [
+    "original-t2-r8"
+   ],
+   "rule_notes": [
+    "Mindestens 60 Minuten plus eine ausdrücklich definierte Infusionstherapie. Für Antibiotika verlangt diese GOP konsumierende Erkrankung (fortgeschrittenes Malignom/HIV im Stadium AIDS); einfache Antibiotikagabe genügt nicht."
+   ]
+  },
+  {
+   "id": "EBM:32247",
+   "system": "EBM",
+   "code": "32247",
+   "short_label": "Blutgase / Säure-Basen-Status",
+   "official_label": "Bestimmung der Blutgase und des Säure-Basen-Status",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "SynLab/externe Laborleistung voreingestellt; eigene POCT-/BGA-Erbringung und Berechtigung gesondert bestätigen.",
+   "ownership": "external_by_default_with_own_service_override",
+   "clinical_questions": [
+    {
+     "id": "EBM_32247_r1",
+     "text": "Bestimmung der Wasserstoffionenkonzentration (pH) im Blut,"
+    },
+    {
+     "id": "EBM_32247_r2",
+     "text": "Bestimmung des Kohlendioxidpartialdrucks (pCO2),"
+    },
+    {
+     "id": "EBM_32247_r3",
+     "text": "Bestimmung des Sauerstoffpartialdrucks (pO2)"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_32247_r1"
+     },
+     {
+      "evidence": "EBM_32247_r2"
+     },
+     {
+      "evidence": "EBM_32247_r3"
+     }
+    ]
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 799
+   },
+   "original_position_ids": [
+    "original-t2-r9"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "EBM:03320",
+   "system": "EBM",
+   "code": "03320",
+   "short_label": "EKG – enthaltene Teilleistung, kein eigener Ansatz",
+   "official_label": "EKG – enthaltene Teilleistung; keine aktive eigenständig abrechenbare GOP",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": false,
+   "default_export_blocked": true,
+   "default_export_block_reason": "In Versichertenpauschale enthalten; kein zusätzlicher Ansatz.",
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "original_03320_ecg_performed",
+     "text": "Ein EKG wurde im aktuellen Behandlungskontakt tatsächlich durchgeführt; es handelt sich nicht nur um einen Vorbefund, eine Planung oder eine Empfehlung."
+    }
+   ],
+   "documentary_logic": {
+    "evidence": "original_03320_ecg_performed"
+   },
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "version": "2026/Q4",
+    "section": "Anhang 1"
+   },
+   "original_position_ids": [
+    "original-t2-r10"
+   ],
+   "rule_notes": [
+    "03320 steht in Anhang 1 als in der Versichertenpauschale enthaltene EKG-Leistung. Für reguläre hausärztliche KV-Abrechnung keine eigenständige zusätzlich ansetzbare GOP."
+   ]
+  },
+  {
+   "id": "GOAE:1",
+   "system": "GOAE",
+   "code": "1",
+   "short_label": "Beratung, auch telefonisch",
+   "official_label": "Beratung - auch mittels Fernsprecher -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-1-leistung",
+     "text": "Beratung - auch mittels Fernsprecher -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-1-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 1"
+   },
+   "original_position_ids": [
+    "original-t3-r2"
+   ],
+   "rule_notes": [
+    "Die GOÄ 1 enthält keine obere Grenze von 10 Minuten. Der Leistungsinhalt ist Beratung, auch telefonisch."
+   ]
+  },
+  {
+   "id": "GOAE:2",
+   "system": "GOAE",
+   "code": "2",
+   "short_label": "Wiederholungsrezept / Überweisung / Befundübermittlung ohne Beratung",
+   "official_label": "Ausstellung von Wiederholungsrezepten und/oder Überweisungen und/oder Übermittlung von Befunden oder ärztlichen Anordnungen - auch mittels Fernsprecher - durch die Arzthelferin und/oder Messung von Körperzuständen (z.B. Blutdruck, Temperatur) ohne Beratung, bei einer Inanspruchnahme des Arztes",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2-leistung",
+     "text": "Ausstellung von Wiederholungsrezepten und/oder Überweisungen und/oder Übermittlung von Befunden oder ärztlichen Anordnungen - auch mittels Fernsprecher - durch die Arzthelferin und/oder Messung von Körperzuständen (z.B. Blutdruck, Temperatur) ohne Beratung, bei einer Inanspruchnahme des Arztes"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 2"
+   },
+   "original_position_ids": [
+    "original-t3-r3"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:3",
+   "system": "GOAE",
+   "code": "3",
+   "short_label": "Eingehende Beratung, mindestens 10 Minuten",
+   "official_label": "Eingehende, das gewöhnliche Maß übersteigende Beratung - auch mittels Fernsprecher -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-3-leistung",
+     "text": "Eingehende, das gewöhnliche Maß übersteigende Beratung - auch mittels Fernsprecher -"
+    },
+    {
+     "id": "GOAE-3-verified-counselling_exceeds_usual_extent",
+     "text": "Die Beratung war eingehend und ging über das gewöhnliche Maß hinaus."
+    },
+    {
+     "id": "GOAE-3-priority-documented-counselling-ten-minutes",
+     "text": "Die eingehende Beratung des aktuellen Behandlungskontakts dauerte dokumentiert mindestens 10 Minuten. Eine reine Verweildauer oder Untersuchungs-/Infusionszeit genügt dafür nicht."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "all": [
+       {
+        "evidence": "GOAE-3-leistung"
+       },
+       {
+        "evidence": "GOAE-3-verified-counselling_exceeds_usual_extent"
+       }
+      ]
+     },
+     {
+      "evidence": "GOAE-3-priority-documented-counselling-ten-minutes"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 3"
+   },
+   "original_position_ids": [
+    "original-t3-r4"
+   ],
+   "rule_notes": [
+    "Mindestens 10 Minuten; allein oder zusammen mit Untersuchung 5, 6, 7, 8, 800 oder 801."
+   ]
+  },
+  {
+   "id": "GOAE:4",
+   "system": "GOAE",
+   "code": "4",
+   "short_label": "Fremdanamnese / Unterweisung einer Bezugsperson",
+   "official_label": "Erhebung der Fremdanamnese über einen Kranken und/oder Unterweisung und Führung der Bezugsperson(en) - im Zusammenhang mit der Behandlung eines Kranken -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-4-leistung",
+     "text": "Erhebung der Fremdanamnese über einen Kranken und/oder Unterweisung und Führung der Bezugsperson(en) - im Zusammenhang mit der Behandlung eines Kranken -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-4-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 4"
+   },
+   "original_position_ids": [
+    "original-t3-r5"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:5",
+   "system": "GOAE",
+   "code": "5",
+   "short_label": "Symptombezogene Untersuchung",
+   "official_label": "Symptombezogene Untersuchung",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-5-leistung",
+     "text": "Symptombezogene Untersuchung"
+    },
+    {
+     "id": "GOAE-5-verified-symptom_focused_examination",
+     "text": "Symptombezogene Untersuchung"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-5-leistung"
+     },
+     {
+      "evidence": "GOAE-5-verified-symptom_focused_examination"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 5"
+   },
+   "original_position_ids": [
+    "original-t3-r6"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:6",
+   "system": "GOAE",
+   "code": "6",
+   "short_label": "Vollständige Untersuchung mindestens eines Organsystems (Nr. 6)",
+   "official_label": "Vollständige körperliche Untersuchung mindestens eines der folgenden Organsysteme: alle Augenabschnitte, der gesamte HNO-Bereich, das stomatognathe System, die Nieren und ableitenden Harnwege (bei Männern auch gegebenenfalls einschließlich der männlichen Geschlechtsorgane) oder Untersuchung zur Erhebung eines vollständigen Gefäßstatus - gegebenenfalls einschließlich Dokumentation -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-6-organ-1",
+     "text": "Vollständige Untersuchung bei den Augen: beidseitige Inspektion des äußeren Auges, beidseitige Untersuchung der vorderen und mittleren Augenabschnitte sowie des Augenhintergrunds;"
+    },
+    {
+     "id": "GOAE-6-organ-2",
+     "text": "Vollständige Untersuchung bei dem HNO-Bereich: Inspektion der Nase, des Naseninnern, des Rachens, beider Ohren, beider äußerer Gehörgänge und beider Trommelfelle, Spiegelung des Kehlkopfs;"
+    },
+    {
+     "id": "GOAE-6-organ-3",
+     "text": "Vollständige Untersuchung bei dem stomatognathen System: Inspektion der Mundhöhle, Inspektion und Palpation der Zunge und beider Kiefergelenke sowie vollständiger Zahnstatus;"
+    },
+    {
+     "id": "GOAE-6-organ-4",
+     "text": "Vollständige Untersuchung bei den Nieren und ableitenden Harnwegen: Palpation der Nierenlager und des Unterbauchs, Inspektion des äußeren Genitale sowie Digitaluntersuchung des Enddarms, bei Männern zusätzlich Digitaluntersuchung der Prostata, Prüfung der Bruchpforten sowie Inspektion und Palpation der Hoden und Nebenhoden;"
+    },
+    {
+     "id": "GOAE-6-organ-5",
+     "text": "Vollständige Untersuchung bei dem Gefäßstatus: Palpation und gegebenenfalls Auskultation der Arterien an beiden Handgelenken, Ellenbeugen, Achseln, Fußrücken, Sprunggelenken, Kniekehlen, Leisten sowie der tastbaren Arterien an Hals und Kopf, Inspektion und gegebenenfalls Palpation der oberflächlichen Bein- und Halsvenen."
+    }
+   ],
+   "documentary_logic": {
+    "any": [
+     {
+      "evidence": "GOAE-6-organ-1"
+     },
+     {
+      "evidence": "GOAE-6-organ-2"
+     },
+     {
+      "evidence": "GOAE-6-organ-3"
+     },
+     {
+      "evidence": "GOAE-6-organ-4"
+     },
+     {
+      "evidence": "GOAE-6-organ-5"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 6"
+   },
+   "original_position_ids": [
+    "original-t3-r7"
+   ],
+   "rule_notes": [
+    "Vollständige Untersuchung mindestens eines der aufgelisteten Organsysteme; die Untersuchung der aufgeführten Systeme ist nicht kumulativ erforderlich."
+   ]
+  },
+  {
+   "id": "GOAE:7",
+   "system": "GOAE",
+   "code": "7",
+   "short_label": "Vollständige Untersuchung mindestens eines Organsystems (Nr. 7)",
+   "official_label": "Vollständige körperliche Untersuchung mindestens eines der folgenden Organsysteme: das gesamte Hautorgan, die Stütz- und Bewegungsorgane, alle Brustorgane, alle Bauchorgane, der gesamte weibliche Genitaltrakt (gegebenenfalls einschließlich Nieren und ableitende Harnwege) - gegebenenfalls einschließlich Dokumentation -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-7-organ-1",
+     "text": "Vollständige Untersuchung bei dem Hautorgan: Inspektion der gesamten Haut, Hautanhangsgebilde und sichtbaren Schleimhäute, gegebenenfalls einschließlich Prüfung des Dermographismus und Untersuchung mittels Glasspatel;"
+    },
+    {
+     "id": "GOAE-7-organ-2",
+     "text": "Vollständige Untersuchung bei den Stütz- und Bewegungsorganen: Inspektion, Palpation und orientierende Funktionsprüfung der Gelenke und der Wirbelsäule einschließlich Prüfung der Reflexe;"
+    },
+    {
+     "id": "GOAE-7-organ-3",
+     "text": "Vollständige Untersuchung bei den Brustorganen: Auskultation und Perkussion von Herz und Lunge sowie Blutdruckmessung;"
+    },
+    {
+     "id": "GOAE-7-organ-4",
+     "text": "Vollständige Untersuchung bei den Bauchorganen: Palpation, Perkussion und Auskultation der Bauchorgane einschließlich palpatorischer Prüfung der Bruchpforten und der Nierenlager;"
+    },
+    {
+     "id": "GOAE-7-organ-5",
+     "text": "Vollständige Untersuchung bei dem weiblichen Genitaltrakt: bimanuelle Untersuchung der Gebärmutter und der Adnexe, Inspektion des äußeren Genitale, der Vagina und der Portio uteri, Digitaluntersuchung des Enddarms, gegebenenfalls Palpation der Nierenlager und des Unterbauchs."
+    }
+   ],
+   "documentary_logic": {
+    "any": [
+     {
+      "evidence": "GOAE-7-organ-1"
+     },
+     {
+      "evidence": "GOAE-7-organ-2"
+     },
+     {
+      "evidence": "GOAE-7-organ-3"
+     },
+     {
+      "evidence": "GOAE-7-organ-4"
+     },
+     {
+      "evidence": "GOAE-7-organ-5"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 7"
+   },
+   "original_position_ids": [
+    "original-t3-r8"
+   ],
+   "rule_notes": [
+    "Vollständige Untersuchung mindestens eines der in Nr. 7 aufgeführten Organsysteme, einschließlich möglicher Haut- oder Bewegungsorgane."
+   ]
+  },
+  {
+   "id": "GOAE:8",
+   "system": "GOAE",
+   "code": "8",
+   "short_label": "Ganzkörperstatus",
+   "official_label": "Untersuchung zur Erhebung des Ganzkörperstatus, gegebenenfalls einschließlich Dokumentation",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-8-leistung",
+     "text": "Untersuchung zur Erhebung des Ganzkörperstatus, gegebenenfalls einschließlich Dokumentation"
+    },
+    {
+     "id": "GOAE-8-clause-1",
+     "text": "Der Ganzkörperstatus beinhaltet die Untersuchung der Haut, der sichtbaren Schleimhäute, der Brust- und Bauchorgane, der Stütz- und Bewegungsorgane, sowie eine orientierende neurologische Untersuchung."
+    },
+    {
+     "id": "GOAE-8-verified-complete_whole_body_examination_goae8",
+     "text": "Untersuchung zur Erhebung des Ganzkörperstatus, gegebenenfalls einschließlich Dokumentation"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-8-leistung"
+     },
+     {
+      "evidence": "GOAE-8-clause-1"
+     },
+     {
+      "evidence": "GOAE-8-verified-complete_whole_body_examination_goae8"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 8"
+   },
+   "original_position_ids": [
+    "original-t3-r9"
+   ],
+   "rule_notes": [
+    "Ausschluss neben 5, 6, 7 und/oder 800; Ganzkörperstatus enthält auch Haut und Stütz-/Bewegungsorgane."
+   ]
+  },
+  {
+   "id": "GOAE:B",
+   "system": "GOAE",
+   "code": "B",
+   "short_label": "Zuschlag 20–22 / 6–8 Uhr, außerhalb der Sprechstunde",
+   "official_label": "Zuschlag für in der Zeit zwischen 20 und 22 Uhr oder 6 und 8 Uhr außerhalb der Sprechstunde erbrachte Leistungen",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-B-clinical-base",
+     "text": "Beratung, Fremdanamnese oder Untersuchung entsprechend Nummer 1, 3, 4, 5, 6, 7 oder 8 wurde tatsächlich erbracht."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-B-clinical-base"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer B"
+   },
+   "original_position_ids": [
+    "original-t3-r10",
+    "original-t3-r11"
+   ],
+   "rule_notes": [
+    "Schreibweise kanonisch normalisiert (B,C ,D, K1 → B,C,D,K1). Sammelüberschrift für vier getrennte Zuschläge; keine eigene Gebührennummer und kein zusätzlich abrechenbarer Sammelposten.",
+    "Zusätzlich außerhalb der Sprechstunde; übergeordnete Zuschlagsregeln beachten."
+   ]
+  },
+  {
+   "id": "GOAE:C",
+   "system": "GOAE",
+   "code": "C",
+   "short_label": "Zuschlag 22–6 Uhr",
+   "official_label": "Zuschlag für in der Zeit zwischen 22 und 6 Uhr erbrachte Leistungen",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-C-clinical-base",
+     "text": "Beratung, Fremdanamnese oder Untersuchung entsprechend Nummer 1, 3, 4, 5, 6, 7 oder 8 wurde tatsächlich erbracht."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-C-clinical-base"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer C"
+   },
+   "original_position_ids": [
+    "original-t3-r10",
+    "original-t3-r12"
+   ],
+   "rule_notes": [
+    "Schreibweise kanonisch normalisiert (B,C ,D, K1 → B,C,D,K1). Sammelüberschrift für vier getrennte Zuschläge; keine eigene Gebührennummer und kein zusätzlich abrechenbarer Sammelposten.",
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:D",
+   "system": "GOAE",
+   "code": "D",
+   "short_label": "Zuschlag Samstag / Sonntag / Feiertag",
+   "official_label": "Zuschlag für an Samstagen, Sonn- oder Feiertagen erbrachte Leistungen",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-D-clinical-base",
+     "text": "Beratung, Fremdanamnese oder Untersuchung entsprechend Nummer 1, 3, 4, 5, 6, 7 oder 8 wurde tatsächlich erbracht."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-D-clinical-base"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer D"
+   },
+   "original_position_ids": [
+    "original-t3-r10",
+    "original-t3-r13"
+   ],
+   "rule_notes": [
+    "Schreibweise kanonisch normalisiert (B,C ,D, K1 → B,C,D,K1). Sammelüberschrift für vier getrennte Zuschläge; keine eigene Gebührennummer und kein zusätzlich abrechenbarer Sammelposten.",
+    "D ist unter den jeweiligen Voraussetzungen mit B oder C kombinierbar; B und C sind untereinander ausgeschlossen."
+   ]
+  },
+  {
+   "id": "GOAE:K1",
+   "system": "GOAE",
+   "code": "K1",
+   "short_label": "Untersuchungszuschlag vor Vollendung des 4. Lebensjahres",
+   "official_label": "Zuschlag zu Untersuchungen nach Nummer 5, 6, 7 oder 8 bei Kindern bis zum vollendeten 4. Lebensjahr",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-K1-clinical-base",
+     "text": "Eine Untersuchung entsprechend Nummer 5, 6, 7 oder 8 wurde bei einem Kind tatsächlich erbracht."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-K1-clinical-base"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer K1"
+   },
+   "original_position_ids": [
+    "original-t3-r10",
+    "original-t3-r14"
+   ],
+   "rule_notes": [
+    "Schreibweise kanonisch normalisiert (B,C ,D, K1 → B,C,D,K1). Sammelüberschrift für vier getrennte Zuschläge; keine eigene Gebührennummer und kein zusätzlich abrechenbarer Sammelposten.",
+    "Nur zu Untersuchungen 5, 6, 7 oder 8; vor Vollendung des 4. Lebensjahres."
+   ]
+  },
+  {
+   "id": "GOAE:70",
+   "system": "GOAE",
+   "code": "70",
+   "short_label": "Kurze Bescheinigung / Arbeitsunfähigkeitsbescheinigung",
+   "official_label": "Kurze Bescheinigung oder kurzes Zeugnis, Arbeitsunfähigkeitsbescheinigung",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-70-leistung",
+     "text": "Kurze Bescheinigung oder kurzes Zeugnis, Arbeitsunfähigkeitsbescheinigung"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-70-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 70"
+   },
+   "original_position_ids": [
+    "original-t3-r15"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:75",
+   "system": "GOAE",
+   "code": "75",
+   "short_label": "Ausführlicher Krankheits- und Befundbericht",
+   "official_label": "Ausführlicher schriftlicher Krankheits- und Befundbericht (einschließlich Angaben zur Anamnese, zu dem(n) Befund(en), zur epikritischen Bewertung und gegebenenfalls zur Therapie)",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-75-leistung",
+     "text": "Ausführlicher schriftlicher Krankheits- und Befundbericht (einschließlich Angaben zur Anamnese, zu dem(n) Befund(en), zur epikritischen Bewertung und gegebenenfalls zur Therapie)"
+    },
+    {
+     "id": "GOAE-75-verified-detailed_report_including_history_findings_epicrisis",
+     "text": "Ausführlicher schriftlicher Krankheits- und Befundbericht (einschließlich Angaben zur Anamnese, zu dem(n) Befund(en), zur epikritischen Bewertung und gegebenenfalls zur Therapie)"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-75-leistung"
+     },
+     {
+      "evidence": "GOAE-75-verified-detailed_report_including_history_findings_epicrisis"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 75"
+   },
+   "original_position_ids": [
+    "original-t3-r16"
+   ],
+   "rule_notes": [
+    "Ein einfacher Arztbrief oder eine Befundmitteilung genügt nicht automatisch; ausführlicher Bericht mit Anamnese, Befunden, epikritischer Bewertung."
+   ]
+  },
+  {
+   "id": "GOAE:60",
+   "system": "GOAE",
+   "code": "60",
+   "short_label": "Konsiliarische Erörterung zwischen Ärzten",
+   "official_label": "Konsiliarische Erörterung zwischen zwei oder mehr liquidationsberechtigten Ärzten, für jeden Arzt",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-60-leistung",
+     "text": "Konsiliarische Erörterung zwischen zwei oder mehr liquidationsberechtigten Ärzten, für jeden Arzt"
+    },
+    {
+     "id": "GOAE-60-verified-personal_patient_contact_for_consultation",
+     "text": "Der liquidierende Arzt hat sich zuvor oder unmittelbar zur Erörterung persönlich mit dem Patienten befasst."
+    },
+    {
+     "id": "GOAE-60-verified-consultation_not_routine_handover_or_team_meeting",
+     "text": "Es handelt sich um eine fallbezogene konsiliarische Erörterung und keine routinemäßige Übergabe-/Team-/Röntgenbesprechung."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-60-leistung"
+     },
+     {
+      "evidence": "GOAE-60-verified-personal_patient_contact_for_consultation"
+     },
+     {
+      "evidence": "GOAE-60-verified-consultation_not_routine_handover_or_team_meeting"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "B. Grundleistungen und allgemeine Leistungen; Nummer 60"
+   },
+   "original_position_ids": [
+    "original-t3-r17"
+   ],
+   "rule_notes": [
+    "Liquidationsberechtigung und persönlicher Patientenkontakt erforderlich; keine gleichen Krankenhausabteilungen oder Gemeinschaftspraxen und keine routinemäßige Übergabe-/Teambesprechung. Ein pauschaler Ausschluss neben Nr. 5 steht bei Nr. 60 nicht."
+   ]
+  },
+  {
+   "id": "GOAE:200",
+   "system": "GOAE",
+   "code": "200",
+   "short_label": "Verband (Ausnahmen beachten)",
+   "official_label": "Verband - ausgenommen Schnell- und Sprühverbände, Augen-, Ohrenklappen oder Dreiecktücher -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-200-leistung",
+     "text": "Verband - ausgenommen Schnell- und Sprühverbände, Augen-, Ohrenklappen oder Dreiecktücher -"
+    },
+    {
+     "id": "GOAE-200-verified-eligible_bandage_not_quick_or_spray_bandage",
+     "text": "Verband - ausgenommen Schnell- und Sprühverbände, Augen-, Ohrenklappen oder Dreiecktücher -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-200-leistung"
+     },
+     {
+      "evidence": "GOAE-200-verified-eligible_bandage_not_quick_or_spray_bandage"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 200"
+   },
+   "original_position_ids": [
+    "original-t3-r18"
+   ],
+   "rule_notes": [
+    "Schnell-/Sprühverbände, Augen-/Ohrenklappen und Dreiecktücher ausgenommen. Ein Wundverband im Zusammenhang mit derselben operativen Leistung (auch Ätzung/Fremdkörperentfernung), Punktion, Infusion, Transfusion oder Injektion ist bereits Bestandteil dieser Leistung. Keine pauschale Sperre für einen davon unabhängigen, separat belegten Verband an anderer Stelle oder in anderem Leistungskontext. Quelle: GOÄ C.I Allgemeine Bestimmungen."
+   ],
+   "inclusion_questions": [
+    {
+     "id": "GOAE_200_priority_wound_dressing_part_of_same_other_service",
+     "text": "Der konkret geprüfte Wundverband wurde im Zusammenhang mit derselben tatsächlich erbrachten operativen Leistung (auch Ätzung oder Fremdkörperentfernung), Punktion, Infusion, Transfusion oder Injektion angelegt und ist Bestandteil dieser Leistung. Ein separat belegter Verband an anderer Stelle oder in anderem Leistungskontext soll diese Frage nicht erfüllen.",
+     "when_true": "display_as_included_and_block_separate_export_for_this_bandage",
+     "source_location": "GOÄ Anlage C.I Allgemeine Bestimmungen",
+     "do_not_block_by_code_cooccurrence_alone": true
+    }
+   ]
+  },
+  {
+   "id": "GOAE:204",
+   "system": "GOAE",
+   "code": "204",
+   "short_label": "Zirkulärer Kopf-/Rumpfverband, stabilisierender / Kompressionsverband",
+   "official_label": "Zirkulärer Verband des Kopfes oder des Rumpfes (auch als Wundverband); stabilisierender Verband des Halses, des Schulter- oder Hüftgelenks oder einer Extremität über mindestens zwei große Gelenke; Schanz'scher Halskrawattenverband; Kompressionsverband",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-204-leistung",
+     "text": "Zirkulärer Verband des Kopfes oder des Rumpfes (auch als Wundverband); stabilisierender Verband des Halses, des Schulter- oder Hüftgelenks oder einer Extremität über mindestens zwei große Gelenke; Schanz'scher Halskrawattenverband; Kompressionsverband"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-204-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 204"
+   },
+   "original_position_ids": [
+    "original-t3-r19"
+   ],
+   "rule_notes": [
+    "Auch bestimmte stabilisierende Verbände und Kompressionsverband erfasst; genaue Leistungslegende verwenden."
+   ]
+  },
+  {
+   "id": "GOAE:250",
+   "system": "GOAE",
+   "code": "250",
+   "short_label": "Venöse Blutentnahme",
+   "official_label": "Blutentnahme mittels Spritze, Kanüle oder Katheter aus der Vene",
+   "category": "blood_collection",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "separate_from_external_laboratory_results",
+   "clinical_questions": [
+    {
+     "id": "GOAE-250-leistung",
+     "text": "Blutentnahme mittels Spritze, Kanüle oder Katheter aus der Vene"
+    },
+    {
+     "id": "GOAE-250-verified-venous_blood_sampling",
+     "text": "Blutentnahme mittels Spritze, Kanüle oder Katheter aus der Vene"
+    },
+    {
+     "id": "GOAE_250_priority_actual_venous_blood_sample",
+     "text": "Im aktuellen Kontakt wurde tatsächlich eine venöse Blutprobe mittels Spritze, Kanüle oder Katheter entnommen. Die bloße Anlage oder Punktion eines Gefäßzugangs zur Infusion ohne Blutprobe genügt nicht; eine zugleich durchgeführte Infusion schließt die tatsächlich separate Blutprobe nicht automatisch aus."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "all": [
+       {
+        "evidence": "GOAE-250-leistung"
+       },
+       {
+        "evidence": "GOAE-250-verified-venous_blood_sampling"
+       }
+      ]
+     },
+     {
+      "evidence": "GOAE_250_priority_actual_venous_blood_sample"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 250"
+   },
+   "original_position_ids": [
+    "original-t3-r20"
+   ],
+   "rule_notes": [
+    "Tatsächliche venöse Blutentnahme mittels Spritze, Kanüle oder Katheter. Reine Gefäßpunktion zur Anlage eines Infusionszugangs ist keine gesonderte Blutentnahme und bei 270–287 enthalten. Eine separat entnommene venöse Blutprobe kann unabhängig von der Infusion zu prüfen sein; gleichzeitige Infusion allein führt nicht zu einem pauschalen Ausschluss der 250."
+   ]
+  },
+  {
+   "id": "GOAE:252",
+   "system": "GOAE",
+   "code": "252",
+   "short_label": "Injektion subkutan / submukös / intrakutan / intramuskulär",
+   "official_label": "Injektion, subkutan, submukös, intrakutan oder intramuskulär",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-252-leistung",
+     "text": "Injektion, subkutan, submukös, intrakutan oder intramuskulär"
+    },
+    {
+     "id": "GOAE-252-verified-subcutaneous_or_intramuscular_injection",
+     "text": "Injektion, subkutan, submukös, intrakutan oder intramuskulär"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-252-leistung"
+     },
+     {
+      "evidence": "GOAE-252-verified-subcutaneous_or_intramuscular_injection"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 252"
+   },
+   "original_position_ids": [
+    "original-t3-r21"
+   ],
+   "rule_notes": [
+    "Die amtliche Legende umfasst Injektionen subkutan, submukös, intrakutan oder intramuskulär; die Ursprungskurzbezeichnung s.c./i.m. ist unvollständig."
+   ]
+  },
+  {
+   "id": "GOAE:253",
+   "system": "GOAE",
+   "code": "253",
+   "short_label": "Intravenöse Injektion",
+   "official_label": "Injektion, intravenös",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-253-leistung",
+     "text": "Injektion, intravenös"
+    },
+    {
+     "id": "GOAE-253-verified-intravenous_injection",
+     "text": "Injektion, intravenös"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-253-leistung"
+     },
+     {
+      "evidence": "GOAE-253-verified-intravenous_injection"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 253"
+   },
+   "original_position_ids": [
+    "original-t3-r22"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:270",
+   "system": "GOAE",
+   "code": "270",
+   "short_label": "Subkutane Infusion",
+   "official_label": "Infusion, subkutan",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-270-leistung",
+     "text": "Infusion, subkutan"
+    },
+    {
+     "id": "GOAE-270-verified-subcutaneous_infusion",
+     "text": "Infusion, subkutan"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-270-leistung"
+     },
+     {
+      "evidence": "GOAE-270-verified-subcutaneous_infusion"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 270"
+   },
+   "original_position_ids": [
+    "original-t3-r23"
+   ],
+   "rule_notes": [
+    "Subkutane Infusion, höchstens einmal je Behandlungstag. Erforderliche Gefäßpunktionen sind Bestandteil der Leistungen 270–287. Eine tatsächlich separate venöse Blutentnahme ist davon zu unterscheiden und nicht bloß wegen einer gleichzeitig erbrachten Infusion ausgeschlossen."
+   ],
+   "count_rules": {
+    "scope": "day",
+    "maximum": 1
+   },
+   "included_content": [
+    {
+     "item": "erforderliche Gefäßpunktion",
+     "applies_to_codes": [
+      "270",
+      "271",
+      "272",
+      "273",
+      "274",
+      "275",
+      "276",
+      "277",
+      "278",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287"
+     ],
+     "source_location": "GOÄ C.II Allgemeine Bestimmungen",
+     "does_not_imply_exclusion_of_actual_separate_blood_sample": true
+    }
+   ]
+  },
+  {
+   "id": "GOAE:271",
+   "system": "GOAE",
+   "code": "271",
+   "short_label": "Intravenöse Infusion bis 30 Minuten",
+   "official_label": "Infusion, intravenös, bis zu 30 Minuten Dauer",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-271-leistung",
+     "text": "Infusion, intravenös, bis zu 30 Minuten Dauer"
+    },
+    {
+     "id": "GOAE-271-verified-intravenous_infusion",
+     "text": "Infusion, intravenös, bis zu 30 Minuten Dauer"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-271-leistung"
+     },
+     {
+      "evidence": "GOAE-271-verified-intravenous_infusion"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 271"
+   },
+   "original_position_ids": [
+    "original-t3-r24"
+   ],
+   "rule_notes": [
+    "Intravenöse Infusion bis 30 Minuten Dauer. Je Gefäßzugang einmal, insgesamt höchstens zweimal je Behandlungstag; ein zweiter Ansatz setzt gesonderte Punktionen verschiedener Blutgefäße voraus. 271–276 nicht nebeneinander. Erforderliche Gefäßpunktionen sind bei 270–287 enthalten; keine pauschale Sperre einer tatsächlich separat belegten venösen Blutprobe nach 250."
+   ],
+   "count_rules": {
+    "scope": "day",
+    "maximum": 2,
+    "maximum_per_vascular_access": 1,
+    "second_count_requires_separate_punctures_of_different_vessels": true,
+    "do_not_infer_multiple_accesses_from_sequential_drugs_or_solutions": true
+   },
+   "billing_rules": [
+    {
+     "type": "mutually_exclusive",
+     "scope": "same_service_context",
+     "codes": [
+      "271",
+      "272",
+      "273",
+      "274",
+      "275",
+      "276"
+     ],
+     "source_location": "GOÄ C.II Allgemeine Bestimmungen"
+    }
+   ],
+   "included_content": [
+    {
+     "item": "erforderliche Gefäßpunktion",
+     "applies_to_codes": [
+      "270",
+      "271",
+      "272",
+      "273",
+      "274",
+      "275",
+      "276",
+      "277",
+      "278",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287"
+     ],
+     "source_location": "GOÄ C.II Allgemeine Bestimmungen",
+     "does_not_imply_exclusion_of_actual_separate_blood_sample": true
+    }
+   ]
+  },
+  {
+   "id": "GOAE:375",
+   "system": "GOAE",
+   "code": "375",
+   "short_label": "Schutzimpfung i.m. / s.c., gegebenenfalls mit Impfpass-Eintragung",
+   "official_label": "Schutzimpfung (intramuskulär, subkutan) - gegebenenfalls einschließlich Eintragung in den Impfpaß -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE_375_priority_actual_im_or_sc_vaccination",
+     "text": "Eine Schutzimpfung wurde im aktuellen Kontakt intramuskulär oder subkutan tatsächlich verabreicht. Die Eintragung in den Impfpass ist gegebenenfalls eingeschlossen, aber keine zwingende zusätzliche Bedingung dieser Leistung."
+    }
+   ],
+   "documentary_logic": {
+    "evidence": "GOAE_375_priority_actual_im_or_sc_vaccination"
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 375"
+   },
+   "original_position_ids": [
+    "original-t3-r25"
+   ],
+   "rule_notes": [
+    "Schutzimpfung intramuskulär oder subkutan. Der Eintrag in den Impfpass ist gegebenenfalls eingeschlossen und keine zusätzliche zwingende Dokumentationsbedingung der GOÄ 375."
+   ],
+   "optional_content": [
+    "Eintragung in den Impfpass"
+   ]
+  },
+  {
+   "id": "GOAE:377",
+   "system": "GOAE",
+   "code": "377",
+   "short_label": "Zusatzinjektion bei Parallelimpfung",
+   "official_label": "Zusatzinjektion bei Parallelimpfung",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-377-leistung",
+     "text": "Zusatzinjektion bei Parallelimpfung"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-377-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 377"
+   },
+   "original_position_ids": [
+    "original-t3-r26"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:410",
+   "system": "GOAE",
+   "code": "410",
+   "short_label": "Ultraschalluntersuchung eines Organs",
+   "official_label": "Ultraschalluntersuchung eines Organs",
+   "category": "ultrasound",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "do_not_infer_external_from_ultrasound_code",
+   "clinical_questions": [
+    {
+     "id": "GOAE-410-leistung",
+     "text": "Ultraschalluntersuchung eines Organs"
+    },
+    {
+     "id": "GOAE-410-verified-one_organ_sonography_organ_named",
+     "text": "Das sonographisch untersuchte Organ ist eindeutig dokumentiert."
+    },
+    {
+     "id": "GOAE_410_priority_structures_two_planes",
+     "text": "Die Organstrukturen des konkret für diesen Kandidaten angesetzten Organs wurden bei der aktuellen gezielten Ultraschalluntersuchung in mindestens zwei Ebenen differenziert; die Untersuchungsanforderung ist belegt."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "all": [
+       {
+        "evidence": "GOAE-410-leistung"
+       },
+       {
+        "evidence": "GOAE-410-verified-one_organ_sonography_organ_named"
+       }
+      ]
+     },
+     {
+      "evidence": "GOAE_410_priority_structures_two_planes"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 410"
+   },
+   "original_position_ids": [
+    "original-t3-r27"
+   ],
+   "rule_notes": [
+    "Gezielte Ultraschalluntersuchung eines Organs mit Differenzierung der Organstrukturen in mindestens zwei Ebenen (GOÄ C.VI Nr. 7). Die damit verbundene bloße Darstellung von Nachbarorganen ist eingeschlossen. Organ in der Rechnung angeben; je Sitzung einmal; nicht neben einer weiteren Basisleistung 410–418."
+   ],
+   "additional_source_locations": [
+    "GOÄ C.VI Allgemeine Bestimmungen Nr. 2/3/6/7"
+   ],
+   "count_rules": {
+    "scope": "session",
+    "maximum": 1
+   },
+   "billing_rules": [
+    {
+     "type": "mutually_exclusive",
+     "scope": "session",
+     "codes": [
+      "410",
+      "411",
+      "412",
+      "413",
+      "414",
+      "415",
+      "416",
+      "417",
+      "418"
+     ],
+     "source_location": "GOÄ C.VI Allgemeine Bestimmungen Nr. 3"
+    }
+   ]
+  },
+  {
+   "id": "GOAE:420",
+   "system": "GOAE",
+   "code": "420",
+   "short_label": "Je weiteres sonographisch untersuchtes Organ, höchstens 3-mal",
+   "official_label": "Ultraschalluntersuchung von bis zu drei weiteren Organen im Anschluß an eine der Leistungen nach den Nummern 410 bis 418, je Organ",
+   "category": "ultrasound",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "do_not_infer_external_from_ultrasound_code",
+   "clinical_questions": [
+    {
+     "id": "GOAE-420-leistung",
+     "text": "Ultraschalluntersuchung von bis zu drei weiteren Organen im Anschluß an eine der Leistungen nach den Nummern 410 bis 418, je Organ"
+    },
+    {
+     "id": "GOAE-420-verified-additional_organs_named_and_examined",
+     "text": "Zusätzliche tatsächlich sonographisch untersuchte Organe sind einzeln dokumentiert."
+    },
+    {
+     "id": "GOAE_420_priority_structures_two_planes",
+     "text": "Die Organstrukturen des konkret für diesen Kandidaten angesetzten Organs wurden bei der aktuellen gezielten Ultraschalluntersuchung in mindestens zwei Ebenen differenziert; die Untersuchungsanforderung ist belegt."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "all": [
+       {
+        "evidence": "GOAE-420-leistung"
+       },
+       {
+        "evidence": "GOAE-420-verified-additional_organs_named_and_examined"
+       }
+      ]
+     },
+     {
+      "evidence": "GOAE_420_priority_structures_two_planes"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 420"
+   },
+   "original_position_ids": [
+    "original-t3-r28"
+   ],
+   "rule_notes": [
+    "Je zusätzlich gezielt untersuchtem Organ, höchstens dreimal je Sitzung, im Anschluss an eine Basisleistung 410–418. Auch das zusätzliche Organ muss mit Differenzierung der Strukturen in mindestens zwei Ebenen untersucht sein. Die beiläufige Darstellung eines Nachbarorgans ist bereits in der gezielten Organuntersuchung enthalten und keine zusätzliche 420. Organe in der Rechnung angeben."
+   ],
+   "additional_source_locations": [
+    "GOÄ C.VI Allgemeine Bestimmungen Nr. 2/3/6/7"
+   ],
+   "count_rules": {
+    "scope": "session",
+    "maximum": 3
+   },
+   "billing_rules": [
+    {
+     "type": "requires_any_code",
+     "scope": "session",
+     "codes": [
+      "410",
+      "411",
+      "412",
+      "413",
+      "414",
+      "415",
+      "416",
+      "417",
+      "418"
+     ],
+     "source_location": "GOÄ Nummer 420"
+    }
+   ],
+   "inclusion_questions": [
+    {
+     "id": "GOAE_420_priority_incidental_neighbor_organ_only",
+     "text": "Das für den zusätzlichen Ansatz herangezogene Organ wurde lediglich als Nachbarorgan bei der gezielten Untersuchung eines anderen Organs mit dargestellt; eine eigenständige gezielte Untersuchung dieses zusätzlichen Organs in mindestens zwei Ebenen ist nicht dokumentiert.",
+     "when_true": "display_as_included_and_block_separate_export_for_this_organ",
+     "source_location": "GOÄ C.VI Allgemeine Bestimmungen Nr. 7"
+    }
+   ]
+  },
+  {
+   "id": "GOAE:401",
+   "system": "GOAE",
+   "code": "401",
+   "short_label": "Duplex-Zuschlag zu Nr. 410 bis 418",
+   "official_label": "Zuschlag zu den sonographischen Leistungen nach den Nummern 410 bis 418 bei zusätzlicher Anwendung des Duplex-Verfahrens -gegebenenfalls einschließlich Farbkodierung -",
+   "category": "ultrasound",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "do_not_infer_external_from_ultrasound_code",
+   "clinical_questions": [
+    {
+     "id": "GOAE-401-leistung",
+     "text": "Zuschlag zu den sonographischen Leistungen nach den Nummern 410 bis 418 bei zusätzlicher Anwendung des Duplex-Verfahrens -gegebenenfalls einschließlich Farbkodierung -"
+    },
+    {
+     "id": "GOAE-401-verified-duplex_applied_in_addition_to_sonography",
+     "text": "Zuschlag zu den sonographischen Leistungen nach den Nummern 410 bis 418 bei zusätzlicher Anwendung des Duplex-Verfahrens -gegebenenfalls einschließlich Farbkodierung -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-401-leistung"
+     },
+     {
+      "evidence": "GOAE-401-verified-duplex_applied_in_addition_to_sonography"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 401"
+   },
+   "original_position_ids": [
+    "original-t3-r29"
+   ],
+   "rule_notes": [
+    "Zusätzliche Anwendung des Duplex-Verfahrens, gegebenenfalls mit Farbkodierung, zu einer zulässigen Basisleistung 410–418. Nicht neben 406, 422–424, 644, 645, 649 oder 1754. Höchstens einmal je Sitzung und nur einfacher Gebührensatz; tatsächliche Duplexanwendung und passende Basisleistung erforderlich."
+   ],
+   "billing_rules": [
+    {
+     "type": "requires_any_code",
+     "scope": "session",
+     "codes": [
+      "410",
+      "411",
+      "412",
+      "413",
+      "414",
+      "415",
+      "416",
+      "417",
+      "418"
+     ],
+     "source_location": "GOÄ Nummer 401"
+    },
+    {
+     "type": "excludes_codes",
+     "scope": "session",
+     "codes": [
+      "406",
+      "422",
+      "423",
+      "424",
+      "644",
+      "645",
+      "649",
+      "1754"
+     ],
+     "source_location": "GOÄ Nummer 401"
+    },
+    {
+     "type": "maximum_count",
+     "scope": "session",
+     "maximum": 1,
+     "source_location": "GOÄ C.VI Allgemeine Bestimmungen Nr. 2"
+    },
+    {
+     "type": "fixed_multiplier",
+     "value": 1,
+     "source_location": "GOÄ C.VI Allgemeine Bestimmungen Nr. 1"
+    }
+   ]
+  },
+  {
+   "id": "GOAE:602",
+   "system": "GOAE",
+   "code": "602",
+   "short_label": "Oxymetrie (Sauerstoffsättigung)",
+   "official_label": "Oxymetrische Untersuchung(en) (Bestimmung der prozentualen Sauerstoffsättigung im Blut) -gegebenenfalls einschließlich Bestimmung(en) nach Belastung -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-602-leistung",
+     "text": "Oxymetrische Untersuchung(en) (Bestimmung der prozentualen Sauerstoffsättigung im Blut) -gegebenenfalls einschließlich Bestimmung(en) nach Belastung -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-602-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "F. Innere Medizin, Kinderheilkunde, Dermatologie; Nummer 602"
+   },
+   "original_position_ids": [
+    "original-t3-r30"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:650",
+   "system": "GOAE",
+   "code": "650",
+   "short_label": "EKG zur Rhythmusstörungsdiagnostik / Verlaufskontrolle",
+   "official_label": "Elektrokardiographische Untersuchung zur Feststellung einer Rhythmusstörung und/oder zur Verlaufskontrolle - gegebenenfalls als Notfall-EKG -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-650-leistung",
+     "text": "Elektrokardiographische Untersuchung zur Feststellung einer Rhythmusstörung und/oder zur Verlaufskontrolle - gegebenenfalls als Notfall-EKG -"
+    },
+    {
+     "id": "GOAE-650-verified-ecg_for_arrhythmia_or_course_monitoring",
+     "text": "Elektrokardiographische Untersuchung zur Feststellung einer Rhythmusstörung und/oder zur Verlaufskontrolle - gegebenenfalls als Notfall-EKG -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-650-leistung"
+     },
+     {
+      "evidence": "GOAE-650-verified-ecg_for_arrhythmia_or_course_monitoring"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "F. Innere Medizin, Kinderheilkunde, Dermatologie; Nummer 650"
+   },
+   "original_position_ids": [
+    "original-t3-r31"
+   ],
+   "rule_notes": [
+    "Rhythmusstörungsdiagnostik und/oder Verlaufskontrolle, ggf. Notfall-EKG; nicht jedes in einer Notaufnahme geschriebene EKG ist dadurch Nr. 650."
+   ]
+  },
+  {
+   "id": "GOAE:651",
+   "system": "GOAE",
+   "code": "651",
+   "short_label": "Ruhe-EKG, mindestens 9 Ableitungen",
+   "official_label": "Elektrokardiographische Untersuchung in Ruhe - auch gegebenenfalls nach Belastung - mit Extremitäten- und Brustwandableitungen (mindestens neun Ableitungen)",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-651-leistung",
+     "text": "Elektrokardiographische Untersuchung in Ruhe - auch gegebenenfalls nach Belastung - mit Extremitäten- und Brustwandableitungen (mindestens neun Ableitungen)"
+    },
+    {
+     "id": "GOAE-651-verified-resting_ecg_with_limb_and_precordial_leads",
+     "text": "Elektrokardiographische Untersuchung in Ruhe - auch gegebenenfalls nach Belastung - mit Extremitäten- und Brustwandableitungen (mindestens neun Ableitungen)"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-651-leistung"
+     },
+     {
+      "evidence": "GOAE-651-verified-resting_ecg_with_limb_and_precordial_leads"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "F. Innere Medizin, Kinderheilkunde, Dermatologie; Nummer 651"
+   },
+   "original_position_ids": [
+    "original-t3-r32"
+   ],
+   "rule_notes": [
+    "Diese Angabe ist grundsätzlich passend; zusätzlich gemeinsamer Ausschluss 650 bis 653 beachten."
+   ]
+  },
+  {
+   "id": "GOAE:3511",
+   "system": "GOAE",
+   "code": "3511",
+   "short_label": "Visuell ausgewerteter Reagenztest (z. B. Urinstix)",
+   "official_label": "Untersuchung eines Körpermaterials mit vorgefertigten Reagenzträgern oder Reagenzzubereitungen und visueller Auswertung (z.B. Glukose, Harnstoff, Urinteststreifen), qualitativ oder semiquantitativ, auch bei Verwendung eines Mehrfachreagenzträgers, je Untersuchung",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "SynLab/externe Laborleistung voreingestellt; eigene POCT-/BGA-Erbringung und Berechtigung gesondert bestätigen.",
+   "ownership": "external_by_default_with_own_service_override",
+   "clinical_questions": [
+    {
+     "id": "GOAE-3511-leistung",
+     "text": "Untersuchung eines Körpermaterials mit vorgefertigten Reagenzträgern oder Reagenzzubereitungen und visueller Auswertung (z.B. Glukose, Harnstoff, Urinteststreifen), qualitativ oder semiquantitativ, auch bei Verwendung eines Mehrfachreagenzträgers, je Untersuchung"
+    },
+    {
+     "id": "GOAE-3511-verified-visual_reagent_evaluation",
+     "text": "Die Untersuchung erfolgte mittels visueller Reagenzauswertung."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-3511-leistung"
+     },
+     {
+      "evidence": "GOAE-3511-verified-visual_reagent_evaluation"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "M. Laboratoriumsuntersuchungen; Nummer 3511"
+   },
+   "original_position_ids": [
+    "original-t3-r33",
+    "original-t3-r41"
+   ],
+   "rule_notes": [
+    "Visuelle Reagenzauswertung; mehrfach messender Testträger nur einmal. Eine apparative Glukosemessung ist nicht automatisch Nr. 3511; auch 3514/3560 und die Laborbedingungen prüfen. Duplikat zu einem Katalogeintrag zusammengeführt.",
+    "Visuelle Reagenzauswertung; mehrfach messender Testträger nur einmal. Eine apparative Glukosemessung ist nicht automatisch Nr. 3511; auch 3514/3560 und die Laborbedingungen prüfen. Duplikat zu einem Katalogeintrag zusammengeführt. Zweiter Eintrag ist ein Listenduplikat, keine zusätzliche Ziffer."
+   ]
+  },
+  {
+   "id": "GOAE:209",
+   "system": "GOAE",
+   "code": "209",
+   "short_label": "Großflächiges Auftragen von Externa auf mindestens eine Körperregion",
+   "official_label": "Großflächiges Auftragen von Externa (z.B. Salben, Cremes, Puder, Lotionen, Lösungen) zur Behandlung von Hautkrankheiten mindestens einer Körperregion (Extremität, Kopf, Brust, Bauch, Rücken), je Sitzung",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-209-leistung",
+     "text": "Großflächiges Auftragen von Externa (z.B. Salben, Cremes, Puder, Lotionen, Lösungen) zur Behandlung von Hautkrankheiten mindestens einer Körperregion (Extremität, Kopf, Brust, Bauch, Rücken), je Sitzung"
+    },
+    {
+     "id": "GOAE-209-verified-large_area_externa_at_least_one_body_region",
+     "text": "Großflächiges Auftragen von Externa (z.B. Salben, Cremes, Puder, Lotionen, Lösungen) zur Behandlung von Hautkrankheiten mindestens einer Körperregion (Extremität, Kopf, Brust, Bauch, Rücken), je Sitzung"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-209-leistung"
+     },
+     {
+      "evidence": "GOAE-209-verified-large_area_externa_at_least_one_body_region"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "C. Nichtgebietsbezogene Sonderleistungen; Nummer 209"
+   },
+   "original_position_ids": [
+    "original-t3-r34"
+   ],
+   "rule_notes": [
+    "Großflächiges Auftragen zur Behandlung mindestens einer Körperregion; bloße Verordnung oder kleines Auftragen genügt nicht automatisch."
+   ]
+  },
+  {
+   "id": "GOAE:2000",
+   "system": "GOAE",
+   "code": "2000",
+   "short_label": "Erstversorgung einer kleinen Wunde",
+   "official_label": "Erstversorgung einer kleinen Wunde",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2000-leistung",
+     "text": "Erstversorgung einer kleinen Wunde"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2000-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2000"
+   },
+   "original_position_ids": [
+    "original-t3-r35"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:2001",
+   "system": "GOAE",
+   "code": "2001",
+   "short_label": "Versorgung einer kleinen Wunde einschließlich Naht",
+   "official_label": "Versorgung einer kleinen Wunde einschließlich Naht",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2001-leistung",
+     "text": "Versorgung einer kleinen Wunde einschließlich Naht"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2001-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2001"
+   },
+   "original_position_ids": [
+    "original-t3-r36"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:2003",
+   "system": "GOAE",
+   "code": "2003",
+   "short_label": "Erstversorgung einer großen / stark verunreinigten Wunde",
+   "official_label": "Erstversorgung einer großen und/oder stark verunreinigten Wunde",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2003-leistung",
+     "text": "Erstversorgung einer großen und/oder stark verunreinigten Wunde"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2003-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2003"
+   },
+   "original_position_ids": [
+    "original-t3-r37"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:2004",
+   "system": "GOAE",
+   "code": "2004",
+   "short_label": "Versorgung einer großen Wunde einschließlich Naht",
+   "official_label": "Versorgung einer großen Wunde einschließlich Naht",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2004-leistung",
+     "text": "Versorgung einer großen Wunde einschließlich Naht"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2004-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2004"
+   },
+   "original_position_ids": [
+    "original-t3-r38"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:2006",
+   "system": "GOAE",
+   "code": "2006",
+   "short_label": "Entzündete / nicht primär heilende Wunde",
+   "official_label": "Behandlung einer Wunde, die nicht primär heilt oder Entzündungserscheinungen oder Eiterungen aufweist - auch Abtragung von Nekrosen an einer Wunde -",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2006-leistung",
+     "text": "Behandlung einer Wunde, die nicht primär heilt oder Entzündungserscheinungen oder Eiterungen aufweist - auch Abtragung von Nekrosen an einer Wunde -"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2006-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2006"
+   },
+   "original_position_ids": [
+    "original-t3-r39"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:2007",
+   "system": "GOAE",
+   "code": "2007",
+   "short_label": "Entfernung von Fäden / Klammern",
+   "official_label": "Entfernung von Fäden oder Klammern",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2007-leistung",
+     "text": "Entfernung von Fäden oder Klammern"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2007-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2007"
+   },
+   "original_position_ids": [
+    "original-t3-r40"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:3710",
+   "system": "GOAE",
+   "code": "3710",
+   "short_label": "Blutgasanalyse",
+   "official_label": "Blutgasanalyse (pH und/oder PCO2 und/oder PO2 und/oder Hb)",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "SynLab/externe Laborleistung voreingestellt; eigene POCT-/BGA-Erbringung und Berechtigung gesondert bestätigen.",
+   "ownership": "external_by_default_with_own_service_override",
+   "clinical_questions": [
+    {
+     "id": "GOAE-3710-leistung",
+     "text": "Blutgasanalyse (pH und/oder PCO2 und/oder PO2 und/oder Hb)"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-3710-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "M. Laboratoriumsuntersuchungen; Nummer 3710"
+   },
+   "original_position_ids": [
+    "original-t3-r42"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:3528",
+   "system": "GOAE",
+   "code": "3528",
+   "short_label": "Schwangerschaftstest (Nachweisgrenze < 500 U/l)",
+   "official_label": "Schwangerschaftstest (Nachweisgrenze des Tests kleiner als 500 U/l)",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "SynLab/externe Laborleistung voreingestellt; eigene POCT-/BGA-Erbringung und Berechtigung gesondert bestätigen.",
+   "ownership": "external_by_default_with_own_service_override",
+   "clinical_questions": [
+    {
+     "id": "GOAE-3528-leistung",
+     "text": "Schwangerschaftstest (Nachweisgrenze des Tests kleiner als 500 U/l)"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-3528-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "M. Laboratoriumsuntersuchungen; Nummer 3528"
+   },
+   "original_position_ids": [
+    "original-t3-r43"
+   ],
+   "rule_notes": [
+    "Nachweisgrenze kleiner als 500 U/l. Nr. 3529 ist die Variante mit Nachweisgrenze kleiner als 50 U/l."
+   ]
+  },
+  {
+   "id": "GOAE:2430",
+   "system": "GOAE",
+   "code": "2430",
+   "short_label": "Eröffnung eines tiefliegenden Abszesses",
+   "official_label": "Eröffnung eines tiefliegenden Abszesses",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2430-leistung",
+     "text": "Eröffnung eines tiefliegenden Abszesses"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2430-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2430"
+   },
+   "original_position_ids": [
+    "original-t3-r44"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  },
+  {
+   "id": "GOAE:2428",
+   "system": "GOAE",
+   "code": "2428",
+   "short_label": "Eröffnung eines oberflächlichen Abszesses",
+   "official_label": "Eröffnung eines oberflächlich unter der Haut oder Schleimhaut liegenden Abszesses oder eines Furunkels",
+   "category": "clinical_service",
+   "always_check": true,
+   "active_independent_code": true,
+   "default_export_blocked": false,
+   "default_export_block_reason": null,
+   "ownership": "verify_actual_provider",
+   "clinical_questions": [
+    {
+     "id": "GOAE-2428-leistung",
+     "text": "Eröffnung eines oberflächlich unter der Haut oder Schleimhaut liegenden Abszesses oder eines Furunkels"
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "GOAE-2428-leistung"
+     }
+    ]
+   },
+   "source_url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+   "source_location": {
+    "section": "L. Chirurgie, Orthopädie; Nummer 2428"
+   },
+   "original_position_ids": [
+    "original-t3-r45"
+   ],
+   "rule_notes": [
+    "Als Kurzbezeichnung im Startkatalog beibehalten; vollständige amtliche Leistungslegende, tatsächliche Erbringung, Profil und Ausschlüsse separat prüfen."
+   ]
+  }
+ ],
+ "derived_check_targets": [
+  {
+   "id": "EBM:32033",
+   "system": "EBM",
+   "code": "32033",
+   "short_label": "Harnstreifentest, mindestens fünf der acht Parameter",
+   "official_label": "Harnstreifentest auf mindestens fünf der folgenden Parameter: Eiweiß, Glukose, Erythrozyten, Leukozyten, Nitrit, pH-Wert, spezifisches Gewicht, Ketonkörper ggf. einschließlich Kontrolle auf Ascorbinsäure einschließlich visueller oder apparativer Auswertung",
+   "category": "laboratory_or_point_of_care",
+   "always_check": true,
+   "is_derived_alternative": true,
+   "derived_from_original_position_ids": [
+    "original-t1-r8"
+   ],
+   "original_position_ids": [],
+   "count_as_additional_original_coverage_target": false,
+   "active_independent_code": true,
+   "default_export_blocked": true,
+   "default_export_block_reason": "Eigene POCT-Erbringung und Berechtigung gesondert bestätigen; externe Laborleistungen bleiben außerhalb der Übernahme.",
+   "clinical_questions": [
+    {
+     "id": "EBM_32033_priority_urine_strip_performed",
+     "text": "Ein Harnstreifentest des Urins wurde im aktuellen Kontakt tatsächlich durchgeführt."
+    },
+    {
+     "id": "EBM_32033_priority_five_of_eight_parameters",
+     "text": "Der aktuelle Harnstreifentest untersuchte mindestens fünf der folgenden acht Parameter: Eiweiß, Glukose, Erythrozyten, Leukozyten, Nitrit, pH-Wert, spezifisches Gewicht und Ketonkörper. Es müssen mindestens fünf untersuchte Parameter oder ein eindeutig beschriebenes entsprechendes Testpanel belegt sein; die bloße Bezeichnung 'Urinstix', 'Urinstatus' oder 'Urintest' genügt nicht."
+    }
+   ],
+   "documentary_logic": {
+    "all": [
+     {
+      "evidence": "EBM_32033_priority_urine_strip_performed"
+     },
+     {
+      "evidence": "EBM_32033_priority_five_of_eight_parameters"
+     }
+    ]
+   },
+   "rule_notes": [
+    "Korrigierte klinische Alternative zur falsch als Urinstix beschrifteten Originalnummer 32030. Zusätzlich stets prüfen, ohne die 20 Originalprüfziele bei EBM/SNR auf 21/21 umzuetikettieren. Nicht neben 01732 und 32880–32882 abrechenbar."
+   ],
+   "source_url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+   "source_location": {
+    "page": 785
+   }
+  }
+ ],
+ "method_corrections": {
+  "schema": "priority-method-corrections-v2",
+  "coverage_note": "Bei EBM/SNR bleiben 20 originale Prüfziele die Bezugsgröße. 32033 wird als korrigierte Alternative zusätzlich immer geprüft; Anzeige zum Beispiel '20/20 Originalziele plus 1 korrigierte Alternative'.",
+  "sources": [
+   {
+    "url": "https://www.kbv.de/documents/praxis/abrechnung/ebm/2026-4-ebm.pdf",
+    "pages": [
+     784,
+     785,
+     843
+    ]
+   },
+   {
+    "url": "https://www.gesetze-im-internet.de/go__1982/anlage.html",
+    "sections": [
+     "C.I Allgemeine Bestimmungen",
+     "C.II Allgemeine Bestimmungen",
+     "C.VI Allgemeine Bestimmungen",
+     "C. Nummer 252",
+     "C. Nummer 375",
+     "C. Nummer 401",
+     "C. Nummer 410",
+     "C. Nummer 420"
+    ]
+   }
+  ]
+ }
+}

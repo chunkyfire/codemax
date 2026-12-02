@@ -1,0 +1,83 @@
+{
+ "source": "EBM 2026/Q4 source_text (catalog.compact.json), Altersklassen der Versichertenpauschalen",
+ "classes": {
+  "03000": [
+   {
+    "phrase": "bis zum vollendeten 4. Lebensjahr",
+    "euro": 28.67,
+    "points": 225
+   },
+   {
+    "phrase": "ab Beginn des 5. bis zum vollendeten 18. Lebensjahr",
+    "euro": 18.09,
+    "points": 142
+   },
+   {
+    "phrase": "ab Beginn des 19. bis zum vollendeten 54. Lebensjahr",
+    "euro": 14.52,
+    "points": 114
+   },
+   {
+    "phrase": "ab Beginn des 55. bis zum vollendeten 75. Lebensjahr",
+    "euro": 18.86,
+    "points": 148
+   },
+   {
+    "phrase": "ab Beginn des 76. Lebensjahres",
+    "euro": 25.48,
+    "points": 200
+   }
+  ],
+  "03100": [
+   {
+    "phrase": "ab Beginn des 19. bis zum vollendeten 54. Lebensjahr",
+    "euro": 45.36,
+    "points": 356
+   },
+   {
+    "phrase": "ab Beginn des 55. bis zum vollendeten 75. Lebensjahr",
+    "euro": 51.34,
+    "points": 403
+   }
+  ],
+  "03110": [
+   {
+    "phrase": "ab Beginn des 19. bis zum vollendeten 54. Lebensjahr",
+    "euro": 19.37,
+    "points": 152
+   },
+   {
+    "phrase": "ab Beginn des 55. bis zum vollendeten 75. Lebensjahr",
+    "euro": 22.04,
+    "points": 173
+   }
+  ],
+  "04000": [
+   {
+    "phrase": "bis zum vollendeten 4. Lebensjahr",
+    "euro": 28.67,
+    "points": 225
+   },
+   {
+    "phrase": "ab Beginn des 5. bis zum vollendeten 18. Lebensjahr",
+    "euro": 18.09,
+    "points": 142
+   },
+   {
+    "phrase": "ab Beginn des 19. bis zum vollendeten 54. Lebensjahr",
+    "euro": 14.52,
+    "points": 114
+   },
+   {
+    "phrase": "ab Beginn des 55. bis zum vollendeten 75. Lebensjahr",
+    "euro": 18.86,
+    "points": 148
+   },
+   {
+    "phrase": "ab Beginn des 76. Lebensjahres",
+    "euro": 25.48,
+    "points": 200
+   }
+  ]
+ }
+}

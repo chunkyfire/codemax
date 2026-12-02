@@ -1,0 +1,26 @@
+{
+  "source": "EBM 2026/Q4, Bestimmungen zum Abschnitt 1.2 Nr. 8 und Nr. 9 (KBV Online-EBM ebm.kbv.de, Datenstand 01.10.2026); ICD-Zuordnung: Hausliste der Abrechnung, abgeglichen mit KV Thüringen 2024",
+  "source_url": "https://ebm.kbv.de",
+  "source_location": "Abschnitt 1.2 Nr. 8 / Nr. 9",
+  "nr8_codes": ["01223", "01224"],
+  "nr9_codes": ["01226"],
+  "nr8": [
+    { "id": "sg_fraktur", "label": "Fraktur der Extremitäten proximal des Metacarpus/Metatarsus", "text": "Fraktur im Bereich der Extremitäten proximal des Metacarpus und Metatarsus als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["S42.*", "S52.*", "S62.0*", "S62.1*", "S72.*", "S82.*", "S92.0", "S92.1", "S92.2*"] },
+    { "id": "sg_sht", "label": "Schädel-Hirn-Trauma mit Bewusstlosigkeit unter 30 Minuten", "text": "Schädel-Hirn-Trauma mit Bewusstlosigkeit von weniger als 30 Minuten als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["S06.0", "S06.70"] },
+    { "id": "sg_tvt", "label": "Akute tiefe Beinvenenthrombose", "text": "Akute tiefe Beinvenenthrombose als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["I80.1", "I80.28"] },
+    { "id": "sg_hypertensiv", "label": "Hypertensive Krise", "text": "Hypertensive Krise als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["I10.01", "I10.11", "I10.91", "I11.01", "I11.91", "I12.01", "I12.91", "I13.01", "I13.11", "I13.21", "I13.91", "I15.01", "I15.11", "I15.21", "I15.81", "I15.91"] },
+    { "id": "sg_ap", "label": "Angina pectoris (ausgenommen I20.9)", "text": "Angina pectoris (ausgenommen nicht näher bezeichnete Angina pectoris I20.9) als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["I20.0", "I20.1", "I20.8"] },
+    { "id": "sg_pneumonie", "label": "Pneumonie", "text": "Pneumonie als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["J10.0", "J11.0", "J12.*", "J13.*", "J14.*", "J15.*", "J16.*", "J17.*", "J18.*", "J68.0", "J69.0", "J69.1", "J69.8", "J85.1", "A48.1", "B01.2", "B05.2", "B25.0", "O74.0", "P23.*"] },
+    { "id": "sg_divertikulitis", "label": "Akute Divertikulitis", "text": "Akute Divertikulitis als gesicherte Behandlungsdiagnose des aktuellen Notfallkontakts (Verdacht, Ausschluss, Zustand nach oder Vorerkrankung zählen nicht)", "icd": ["K57.?2", "K57.?3", "K57.00", "K57.01", "K57.20", "K57.21", "K57.40", "K57.41", "K57.80", "K57.81"] }
+  ],
+  "nr9": [
+    { "id": "sg_kleinkind", "label": "Neugeborenes, Säugling oder Kleinkind", "text": "Patient ist Neugeborenes, Säugling oder Kleinkind (unter 3 Jahre)", "icd": [] },
+    { "id": "sg_kognitiv", "label": "Erheblich komplexe kognitive/emotionale/verhaltensbezogene Beeinträchtigung", "text": "Krankheitsbedingt erheblich komplexe Beeinträchtigung kognitiver, emotionaler und verhaltensbezogener Art, nicht infolge psychotroper Substanzen", "icd": [] },
+    { "id": "sg_frailty", "label": "Ab 70 J. mit geriatrischem Versorgungsbedarf und Frailty", "text": "Patient ab dem vollendeten 70. Lebensjahr mit geriatrischem Versorgungsbedarf und Frailty-Syndrom (unbeabsichtigter Gewichtsverlust, körperliche und/oder geistige Erschöpfung, muskuläre Schwäche, verringerte Ganggeschwindigkeit, verminderte körperliche Aktivität)", "icd": [] },
+    { "id": "sg_demenz", "label": "Demenz, Alzheimer oder primäres Parkinson-Syndrom", "text": "Demenz, Alzheimer-Krankheit oder primäres Parkinson-Syndrom als bekannte gesicherte Diagnose", "icd": ["F00*", "F01*", "F02*", "G30*", "G20.1*", "G20.2*"] }
+  ],
+  "notes": [
+    "Einmal im Behandlungsfall, nur bei persönlichem Arzt-Patienten-Kontakt, am Behandlungstag nicht neben 01626.",
+    "Diagnose nach ICD-10-GM mit Zusatzkennzeichen G kodieren."
+  ]
+}
